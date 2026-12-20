@@ -60,7 +60,7 @@ http://190.93.224.42/USMP/index.m3u8
 #EXTINF:-1 tvg-id="pe0017" tvg-logo="https://i.imgur.com/9my4Gby.png" group-title="PERÚ", Rumbo Minero
 https://live-evg8.tv360.bitel.com.pe/bitel/minero/playlist.m3u8
 
-#EXTINF:-1 tvg-id="justiciatv.pe" tvg-logo="https://i.imgur.com/yjClr2L.png" group-title="PERÚ", Justicia TV
+#EXTINF:-1 tvg-id="pe0024" tvg-logo="https://i.imgur.com/yjClr2L.png" group-title="PERÚ", Justicia TV
 http://190.93.224.42/JUSTICIA-TV/index.m3u8
 
 #EXTINF:-1 tvg-id="0107" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0107.png" group-title="CHILE", Canal 13
