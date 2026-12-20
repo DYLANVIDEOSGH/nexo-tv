@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://puticastillo.github.io/EPGCL/vilma/public/guia-de-programacion.xml.gz" 
+#EXTM3U url-tvg="https://puticastillo.github.io/EPGCL/vilma/public/guia-de-programacion.xml.gz"
 
 #EXTINF:-1 tvg-id="pe0009" tvg-logo="https://i.imgur.com/xbgEdK7.png" group-title="PERÚ", Willax
 http://190.93.224.42/WILLAX/index.m3u8
@@ -325,7 +325,7 @@ http://181.66.249.246:8000/play/a017/index.m3u8
 http://152.231.29.139:8000/play/a0g4/index.m3u8
 
 #EXTINF:-1 tvg-id="0430" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="¡FÚTBOL!", Win+ Fútbol Colombia
-http://152.231.29.139:8000/play/a0je/index.m3u8
+http://190.14.230.70:8000/play/a058/index.m3u8
 
 #EXTINF:-1 tvg-id="0446" tvg-logo="https://i.imgur.com/QlCpUjz.png" group-title="¡FÚTBOL!", Golf Channel Latinoamérica
 http://45.185.163.75:8000/play/a0fo/index.m3u8
