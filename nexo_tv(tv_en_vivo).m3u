@@ -1,0 +1,395 @@
+#EXTM3U url-tvg="https://puticastillo.github.io/EPGCL/vilma/public/guia-de-programacion.xml.gz"
+#EXTINF:-1 tvg-id="pe0009" tvg-logo="https://i.imgur.com/xbgEdK7.png" group-title="Perú", Willax
+http://190.93.224.42/WILLAX/index.m3u8
+#EXTINF:-1 tvg-id="pe0002" tvg-logo="https://i.imgur.com/RouRM0N.png" group-title="Perú", Latina
+http://190.93.224.42/LATINA/index.m3u8
+#EXTINF:-1 tvg-id="pe0010" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0010.png" group-title="Perú", RPP
+http://190.93.224.42/RPP/index.m3u8
+#EXTINF:-1 tvg-id="pe0001" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0005.png" group-title="Perú", América TV
+http://190.93.224.42/AMERICA-TV/index.m3u8
+#EXTINF:-1 tvg-id="pe0004" tvg-logo="https://i.imgur.com/BmeHpWf.png" group-title="Perú", Panamericana
+http://190.93.224.42/PANAMERICANA/index.m3u8
+#EXTINF:-1 tvg-id="pe0007" tvg-logo="https://i.imgur.com/ZLPPVn9.png" group-title="Perú", Canal N
+http://190.108.83.69:8000/play/a07r/index.m3u8
+#EXTINF:-1 tvg-id="pe0005" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0005.png" group-title="Perú", TV Perú
+http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8
+#EXTINF:-1 tvg-id="pe0008" tvg-logo="https://raw.githubusercontent.com/DYLANVIDEOS26/logos/refs/heads/main/directv/peru/sd/196.png" group-title="Perú", ATV+
+http://190.93.224.42/ATV-PLUS/index.m3u8
+#EXTINF:-1 tvg-id="pe0003" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0003.png" group-title="Perú", ATV
+http://190.93.224.42/ATV/index.m3u8
+#EXTINF:-1 tvg-id="pe0014" tvg-logo="https://i.imgur.com/9iTOQ3Q.png" group-title="Perú", Exitosa
+http://190.93.224.42/EXITOSA/index.m3u8
+#EXTINF:-1 tvg-id="pe0021" tvg-logo="https://i.imgur.com/KZDAx7Z.png" group-title="Perú", Viva TV
+http://38.252.208.34:40000/play/a0ex/index.m3u8
+#EXTINF:-1 tvg-id="pe0020" tvg-logo="https://i.imgur.com/Pw9EiXe.png" group-title="Perú", La Tele
+http://190.93.224.42/LA-TELE/index.m3u8
+#EXTINF:-1 tvg-id="pe0006" tvg-logo="https://i.imgur.com/MJmGtGN.png" group-title="Perú", Global
+http://190.93.224.42/GLOBAL/index.m3u8
+#EXTINF:-1 tvg-id="pe0019" tvg-logo="https://i.imgur.com/Z5LEjHC.png" group-title="Perú", TV Perú Noticias
+http://38.52.200.209:8000/play/a02d/index.m3u8
+#EXTINF:-1 tvg-id="pe0022" tvg-logo="https://i.imgur.com/ndS5v9H.png" group-title="Perú", Canal IPe
+http://38.52.200.209:8000/play/a02e/index.m3u8
+#EXTINF:-1 tvg-id="pe0016" tvg-logo="https://i.imgur.com/XlJAom4.png" group-title="Perú", TV Libertad
+https://live-evg8.tv360.bitel.com.pe/bitel/tvlibertadSRT/playlist.m3u8
+#EXTINF:-1 tvg-id="pe0015" tvg-logo="https://i.imgur.com/tLpVClt.png" group-title="Perú", Juntos
+http://45.70.201.81:8000/play/a019/index.m3u8
+#EXTINF:-1 tvg-id="pe0018" tvg-logo="https://i.imgur.com/zVn1jUm.png" group-title="Perú", Trivu
+https://stream2.trivutv.com/memfs/1bc8358a-665e-4bc1-a580-e4fcb54b5103.m3u8
+#EXTINF:-1 tvg-id="pe0025" tvg-logo="https://i.imgur.com/YWt5g54.png" group-title="Perú", USMP TV
+http://190.93.224.42/USMP/index.m3u8
+#EXTINF:-1 tvg-id="pe0017" tvg-logo="https://i.imgur.com/9my4Gby.png" group-title="Perú", Rumbo Minero
+https://live-evg8.tv360.bitel.com.pe/bitel/minero/playlist.m3u8
+#EXTINF:-1 tvg-id="pe0024" tvg-logo="https://i.imgur.com/yjClr2L.png" group-title="Perú", Justicia TV
+http://190.93.224.42/JUSTICIA-TV/index.m3u8
+#EXTINF:-1 tvg-id="pe0023" tvg-logo="https://i.imgur.com/AwzDmqE.png" group-title="Perú", Congreso TV
+http://tvdirect.pro:8080/live/tupadre10/Chrisxd10/281433.m3u
+#EXTINF:-1 tvg-id="0107" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0107.png" group-title="Chile", Canal 13
+http://186.33.57.100:8000/play/a1yh/index.m3u8
+#EXTINF:-1 tvg-id="0113" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0113.png" group-title="Chile", 13C
+http://38.224.48.4:8000/play/a0ri/index.m3u8
+#EXTINF:-1 tvg-id="0214" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0214.png" group-title="Chile", T13 En Vivo
+https://redirector.dps.live/hls/t13/playlist.m3u8
+#EXTINF:-1 tvg-id="0105" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0105.png" group-title="Chile", Mega
+https://pantera1-100gb-cl-movistar.dps.live/mega/mega.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="0109" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0109.png" group-title="Chile", Mega 2
+http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
+#EXTINF:-1 tvg-id="0208" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0208.png" group-title="Chile", Meganoticias
+http://15.204.196.147:22880/MEGANOTICIA-MEGAMEDIA-EE.UU-PROVEEDOR/video.m3u8
+#EXTINF:-1 tvg-id="0226" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0226.png" group-title="Chile", Megatiempo
+http://15.204.196.147:22880/MEGATIEMPO-MEGAMEDIA-EE.UU-PROVEEDOR/video.m3u8
+#EXTINF:-1 tvg-id="0302" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0302.png" group-title="Chile", ETC
+http://38.224.48.4:8000/play/a0xd/index.m3u8
+#EXTINF:-1 tvg-id="0104" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0104.png" group-title="Chile", TVN
+https://iptv.bitred.cl/tvn/index.m3u8
+#EXTINF:-1 tvg-id="0201" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0201.png" group-title="Chile", Canal 24 Horas
+http://186.33.57.100:8000/play/a2sy/index.m3u8
+#EXTINF:-1 tvg-id="0301" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0301.png" group-title="Chile", NTV
+http://38.7.197.119:4000/play/a01o/index.m3u8
+#EXTINF:-1 tvg-id="0106" tvg-logo="https://i.imgur.com/8YE6hdG.png" group-title="Chile", Chilevision
+http://38.7.197.119:4000/play/a01j/index.m3u8
+#EXTINF:-1 tvg-id="0102" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0102.png" group-title="Chile", La Red
+http://38.7.197.119:4000/play/a01a/index.m3u8
+#EXTINF:-1 tvg-id="0103" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0103.png" group-title="Chile", TV+
+http://45.186.254.75:8000/play/a053/index.m3u8
+#EXTINF:-1 tvg-id="0111" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0111.png" group-title="Chile", Zona Latina
+http://45.170.130.224:8000/play/a00x/index.m3u8
+#EXTINF:-1 tvg-id="ar0016" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0016.png" group-title="Argentina", A24
+http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090622&extension=m3u8
+#EXTINF:-1 tvg-id="ar0005" tvg-logo="https://i.imgur.com/UsEdkaO.png" group-title="Argentina", America TV
+http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090632&extension=m3u8
+#EXTINF:-1 tvg-id="ar0012" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0012.png" group-title="Argentina", C5N
+http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090586&extension=m3u8
+#EXTINF:-1 tvg-id="ar0014" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0014.png" group-title="Argentina", Canal 26
+https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
+#EXTINF:-1 tvg-id="ar0001" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0001.png" group-title="Argentina", Canal Siete
+http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090558&extension=m3u8
+#EXTINF:-1 tvg-id="ar0013" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0013.png" group-title="Argentina", Crónica
+http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090576&extension=m3u8
+#EXTINF:-1 tvg-id="ar0004" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0004.png" group-title="Argentina", El Nueve
+http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090564&extension=m3u8
+#EXTINF:-1 tvg-id="ar0003" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0003.png" group-title="Argentina", El Trece
+http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090590&extension=m3u8
+#EXTINF:-1 tvg-id="ar0015" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0015.png" group-title="Argentina", LN+
+http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090574&extension=m3u8
+#EXTINF:-1 tvg-id="ar0006" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0006.png" group-title="Argentina", Net TV
+https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ar0002" tvg-logo="https://i.imgur.com/fPZE8xv.png" group-title="Argentina", Telefe
+http://190.60.60.114:8000/play/a00r/index.m3u8
+#EXTINF:-1 tvg-id="ar0011" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0011.png" group-title="Argentina", Todo Noticias
+http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090610&extension=m3u8
+#EXTINF:-1 tvg-id="co0011" tvg-logo="https://i.imgur.com/KYm3upY.png" group-title="Colombia", Cable Noticias
+http://181.78.211.244:8005/play/a09u/index.m3u8
+#EXTINF:-1 tvg-id="co0003" tvg-logo="https://i.imgur.com/PAYs33u.png" group-title="Colombia", Canal 1
+http://181.78.211.244:8005/play/a086/index.m3u8
+#EXTINF:-1 tvg-id="co0002" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0002.png" group-title="Colombia", Canal RCN
+http://181.78.211.244:8005/play/a088/index.m3u8
+#EXTINF:-1 tvg-id="co0001" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0001.png" group-title="Colombia", Caracol
+http://181.78.211.244:8005/play/a087/index.m3u8
+#EXTINF:-1 tvg-id="co0010" tvg-logo="https://i.imgur.com/KEHTmee.png" group-title="Colombia", City TV
+http://181.78.211.244:8005/play/a08e/index.m3u8
+#EXTINF:-1 tvg-id="co0004" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0004.png" group-title="Colombia", Señal Colombia
+http://181.78.211.244:8005/play/a08b/index.m3u8
+#EXTINF:-1 tvg-id="co0006" tvg-logo="https://i.imgur.com/BaVUca9.png" group-title="Colombia", Teleantioquia
+http://181.78.211.244:8005/play/a07y/index.m3u8
+#EXTINF:-1 tvg-id="co0015" tvg-logo="https://i.imgur.com/FiH4Bwk.png" group-title="Colombia", Telecaribe
+http://181.78.211.244:8005/play/a082/index.m3u8
+#EXTINF:-1 tvg-id="co0007" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0007.png" group-title="Colombia", Telepacifico
+http://181.78.211.244:8005/play/a080/index.m3u8
+#EXTINF:-1 tvg-id="mx0002" tvg-logo="https://i.imgur.com/lKIehwC.png" group-title="México", Azteca UNO
+http://201.174.175.3:8000/play/a0k4/index.m3u8
+#EXTINF:-1 tvg-id="mx0004" tvg-logo="https://i.imgur.com/7RJasrw.png" group-title="México", Azteca 7
+http://45.171.64.30:2000/play/a00i/index.m3u8
+#EXTINF:-1 tvg-id="mx0003" tvg-logo="https://i.imgur.com/8yrUUhp.png" group-title="México", Canal 5
+http://45.171.64.30:2000/play/a038/index.m3u8
+#EXTINF:-1 tvg-id="mx0011" tvg-logo="https://images.pluto.tv/channels/646ccd3681844c000974d6f4/colorLogoPNG_1785346155200.png" group-title="México", ADN Noticias
+https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="mx0007" tvg-logo="https://i.imgur.com/wbhRqNW.png" group-title="México", Canal Once
+https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
+#EXTINF:-1 tvg-id="mx0012" tvg-logo="https://i.imgur.com/DKipXqm.png" group-title="México", Milenio TV
+https://jmp2.uk/plu-652e922db4b047000825f975.m3u8
+#EXTINF:-1 tvg-id="mx0006" tvg-logo="https://i.imgur.com/OcQW9uN.png" group-title="México", Canal 6 Multimedios
+https://mdstrm.com/live-stream-playlist/5f2d9d6ff17144074bd8a284.m3u8
+#EXTINF:-1 tvg-id="4837" tvg-logo="https://i.imgur.com/ILsOgIY.png" group-title="México", Las Estrellas
+https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="py0008" tvg-logo="https://i.imgur.com/U59XdyU.png" group-title="Paraguay", C9N
+https://ddycmnicl95kp.cloudfront.net/live/qnxsy62odjyb/master.m3u8
+#EXTINF:-1 tvg-id="py0004" tvg-logo="https://i.imgur.com/pCc6WIp.png" group-title="Paraguay", La Tele
+http://158.172.217.18:8000/play/a00j/index.m3u8
+#EXTINF:-1 tvg-id="py0006" tvg-logo="https://i.imgur.com/w35jWyH.png" group-title="Paraguay", Paraguay TV
+https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8
+#EXTINF:-1 tvg-id="py0001" tvg-logo="https://i.imgur.com/1mI54ih.png" group-title="Paraguay", SNT
+https://ddycmnicl95kp.cloudfront.net/live/25646ipbno2g/master.m3u8
+#EXTINF:-1 tvg-id="py0003" tvg-logo="https://i.imgur.com/GVTbRus.png" group-title="Paraguay", Trece
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8
+#EXTINF:-1 tvg-id="py0010" tvg-logo="https://i.imgur.com/c2Vf5lP.png" group-title="Paraguay", Unicanal
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/72.m3u8
+#EXTINF:-1 tvg-id="ec0001" tvg-logo="https://i.imgur.com/rSMui75.png" group-title="Ecuador", Ecuavisa
+https://redirector.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="ec0006" tvg-logo="https://i.imgur.com/Zg8sVTO.png" group-title="Ecuador", Ecuador TV
+https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
+#EXTINF:-1 tvg-id="ec0004" tvg-logo="https://i.imgur.com/XOYxCeD.png" group-title="Ecuador", Gamavisión
+http://186.33.57.100:8000/play/a19i/index.m3u8
+#EXTINF:-1 tvg-id="ec0005" tvg-logo="https://i.imgur.com/0CYxOnP.png" group-title="Ecuador", RTS
+http://186.33.57.100:8000/play/a19l/index.m3u8
+#EXTINF:-1 tvg-id="ec0003" tvg-logo="https://i.imgur.com/F0QBKKN.png" group-title="Ecuador", TC Televisión
+http://205.235.6.29:8000/play/a0yg/index.m3u8
+#EXTINF:-1 tvg-id="ec0002" tvg-logo="https://i.imgur.com/aXftxd6.png" group-title="Ecuador", Teleamazonas
+http://157.100.248.242:8080/TeleamazonasHD/index.m3u8
+#EXTINF:-1 tvg-id="sv0001" tvg-logo="https://i.imgur.com/JvUO2Pe.png" group-title="El salvador", Canal 2
+http://45.182.22.53:8000/play/a0ag/index.m3u8
+#EXTINF:-1 tvg-id="sv0002" tvg-logo="https://i.imgur.com/DCPGLG1.png" group-title="El salvador", Canal 4
+http://45.182.22.53:8000/play/a07l/index.m3u8
+#EXTINF:-1 tvg-id="sv0003" tvg-logo="https://i.imgur.com/7gPQh39.png" group-title="El salvador", Canal 6
+http://45.182.22.53:8000/play/a09a/index.m3u8
+#EXTINF:-1 tvg-id="sv0005" tvg-logo="https://i.imgur.com/XpjBKhb.png" group-title="El salvador", Canal 12
+http://45.182.22.53:8000/play/a09b/index.m3u8
+#EXTINF:-1 tvg-id="sv0006" tvg-logo="https://i.imgur.com/Jyx5NZj.png" group-title="El salvador", Canal 21
+http://45.182.22.53:8000/play/a0bo/index.m3u8
+#EXTINF:-1 tvg-id="bo0001" tvg-logo="https://i.imgur.com/1ctMNQb.png" group-title="Bolivia", BTV
+http://190.181.61.93:8000/play/a001/index.m3u8
+#EXTINF:-1 tvg-id="bo0005" tvg-logo="https://i.imgur.com/4USpDax.png" group-title="Bolivia", Bolivision
+http://190.181.61.93:8000/play/a00j/index.m3u8
+#EXTINF:-1 tvg-id="bo0002" tvg-logo="https://i.imgur.com/ExpVRZ4.png" group-title="Bolivia", Unitel
+http://190.181.61.93:8000/play/1909/index.m3u8
+#EXTINF:-1 tvg-id="bo0003" tvg-logo="https://i.imgur.com/wfNaEV9.png" group-title="Bolivia", Red Uno
+http://190.181.61.93:8000/play/a002/index.m3u8
+#EXTINF:-1 tvg-id="bo0006" tvg-logo="https://i.imgur.com/gED75ZK.png" group-title="Bolivia", PAT
+http://186.33.57.100:8000/play/a1vm/index.m3u8
+#EXTINF:-1 tvg-id="bo0008" tvg-logo="https://i.imgur.com/BTtuJ4n.png" group-title="Bolivia", RTP
+http://186.33.57.100:8000/play/a2sn/index.m3u8
+#EXTINF:-1 tvg-id="uy0004" tvg-logo="https://i.imgur.com/GMA3kTA.png" group-title="Uruguay", Canal 4
+http://chile.latamgo.xyz:80/play/oZdUuY039RXtjGu1pqIk0_hgwpgIOyD8JyxsLB2ti1fe7LmhIT8_m4UaVo1xBEUO/m3u8
+#EXTINF:-1 tvg-id="uy0001" tvg-logo="https://i.imgur.com/txZCKFP.png" group-title="Uruguay", Canal 5
+http://chile.latamgo.xyz:80/play/oZdUuY039RXtjGu1pqIk0_hgwpgIOyD8JyxsLB2ti1dJVEWMPZFSvuHPCgr9Lmao/m3u8
+#EXTINF:-1 tvg-id="uy0002" tvg-logo="https://i.imgur.com/qtLlcHf.png" group-title="Uruguay", Canal 10
+http://chile.latamgo.xyz:80/play/8CKwIGQYmFJ1Gb436sz3qzJtLjBe2iyRTnpjvMOtsVAnSgkffR0KaD1zvwTGIVB9/m3u8
+#EXTINF:-1 tvg-id="uy0003" tvg-logo="https://i.imgur.com/d4vBw7z.png" group-title="Uruguay", Teledoce
+http://chile.latamgo.xyz:80/play/oZdUuY039RXtjGu1pqIk0_hgwpgIOyD8JyxsLB2ti1e1rZUBYjzjvqXFuPlrS0p8/m3u8
+#EXTINF:-1 tvg-id="uy0005" tvg-logo="https://i.imgur.com/xmxuCPW.png" group-title="Uruguay", TV Ciudad
+http://tvdirect.lat:8080/live/JRRAFAEL/MAGUIEOP/13095.m3u8
+#EXTINF:-1 tvg-id="pa0004" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/06/TV-Max-en-vivo-Online-696x385.png" group-title="Panamá", TV Max
+http://181.78.121.15:8000/play/a00i/index.m3u8
+#EXTINF:-1 tvg-id="pa0001" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/06/TVN-Panam%C3%A1-en-vivo-Online-696x385.png" group-title="Panamá", TVN
+http://181.78.121.15:8000/play/a00k/index.m3u8
+#EXTINF:-1 tvg-id="pa0003" tvg-logo="https://i.imgur.com/0jojpSl.png" group-title="Panamá", RPC
+http://181.78.121.15:8000/play/a00j/index.m3u8
+#EXTINF:-1 tvg-id="pa0002" tvg-logo="https://i.imgur.com/JFH3sOk.png" group-title="Panamá", Telemetro
+http://181.78.121.15:8000/play/a001/index.m3u8
+#EXTINF:-1 tvg-id="cr0002" tvg-logo="https://i.imgur.com/rZavPPc.png" group-title="Costa rica", Canal 6 Repretel
+http://45.182.22.53:8000/play/a09m/index.m3u8
+#EXTINF:-1 tvg-id="cr0001" tvg-logo="https://i.imgur.com/6BHQ53j.png" group-title="Costa rica", Canal 7 Repretel
+http://45.182.22.53:8000/play/a08q/index.m3u8
+#EXTINF:-1 tvg-id="cr0005" tvg-logo="https://i.imgur.com/GcOUcqq.png" group-title="Costa rica", Multimedios Canal 8
+https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
+#EXTINF:-1 tvg-id="cr0003" tvg-logo="https://i.imgur.com/9uBN2Lf.png" group-title="Costa rica", Canal 11 Repretel
+http://45.182.22.53:8000/play/a09n/index.m3u8
+#EXTINF:-1 tvg-id="0419" tvg-logo="https://i.imgur.com/9cbS34v.png" group-title="¡Fútbol!", Claro Sports Latinoamérica
+http://181.79.87.132:8000/play/a0dr/index.m3u8
+#EXTINF:-1 tvg-id="0431" tvg-logo="https://i.imgur.com/Yc9SKZL.png" group-title="¡Fútbol!", DSports Latinoamérica
+http://190.117.20.37:8000/play/a08d/index.m3u8
+#EXTINF:-1 tvg-id="0432" tvg-logo="https://i.imgur.com/1bD3N9i.png" group-title="¡Fútbol!", DSports 2 Latinoamérica
+http://201.240.104.137:8000/play/dtv2/index.m3u8
+#EXTINF:-1 tvg-id="0433" tvg-logo="https://i.imgur.com/pZdQV0z.png" group-title="¡Fútbol!", DSports+ Latinoamérica
+http://201.240.104.137:8000/play/dtvmas/index.m3u8
+#EXTINF:-1 tvg-id="2411" tvg-logo="https://i.imgur.com/QLrlCHi.png" group-title="¡Fútbol!", ESPN Sur
+https://cablered.iptvperu.tv:1936/cablered/espn_new/playlist.m3u8
+#EXTINF:-1 tvg-id="2412" tvg-logo="https://i.imgur.com/sH9dKbE.png" group-title="¡Fútbol!", ESPN 2 Sur
+https://cablered.iptvperu.tv:1936/cablered/espn2_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0413" tvg-logo="https://i.imgur.com/g3lIRHC.png" group-title="¡Fútbol!", ESPN 3
+https://cablered.iptvperu.tv:1936/cablered/espn3_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0414" tvg-logo="https://i.imgur.com/0Vlzzvl.png" group-title="¡Fútbol!", ESPN 4
+https://cablered.iptvperu.tv:1936/cablered/espn4_new/playlist.m3u8
+#EXTINF:-1 tvg-id="3415" tvg-logo="https://i.imgur.com/z6IFmFB.png" group-title="¡Fútbol!", ESPN 5
+https://cablered.iptvperu.tv:1936/cablered/espn5_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0416" tvg-logo="https://i.imgur.com/1W6bl8N.png" group-title="¡Fútbol!", ESPN 6
+https://cablered.iptvperu.tv:1936/cablered/espn6_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0417" tvg-logo="https://i.imgur.com/yml1rj6.png" group-title="¡Fútbol!", ESPN 7
+https://cablered.iptvperu.tv:1936/cablered/espn7_new/playlist.m3u8
+#EXTINF:-1 tvg-id="1418" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0418.png" group-title="¡Fútbol!", ESPN Premium Argentina
+http://45.188.229.33:8000/play/a1di/index.m3u8
+#EXTINF:-1 tvg-id="0418" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0418.png" group-title="¡Fútbol!", ESPN Premium Chile
+http://38.252.208.34:40000/play/a0mi/index.m3u8
+#EXTINF:-1 tvg-id="0001" tvg-logo="https://i.imgur.com/gauUces.png" group-title="¡Fútbol!", ECDF Ecuador
+http://181.79.87.132:8000/play/a0ca/index.m3u8
+#EXTINF:-1 tvg-id="0408" tvg-logo="https://i.imgur.com/ouXolXT.png" group-title="¡Fútbol!", L1 Perú
+http://38.190.100.202:8000/play/a03c/index.m3u8
+#EXTINF:-1 tvg-id="0454" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0408.png" group-title="¡Fútbol!", L1 Max Perú
+http://38.190.100.202:8000/play/a013/index.m3u8
+#EXTINF:-1 tvg-id="0001" tvg-logo="https://i.imgur.com/nxpA3OX.png" group-title="¡Fútbol!", Movistar Deportes Perú
+http://190.108.83.69:8000/play/a07o/index.m3u8
+#EXTINF:-1 tvg-id="0403" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0403.png" group-title="¡Fútbol!", TNT Sports Chile
+http://38.252.208.34:40000/play/a0se/index.m3u8
+#EXTINF:-1 tvg-id="0401" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0404.png" group-title="¡Fútbol!", TNT Sports Premium Chile
+http://38.252.208.34:40000/play/a0mb/index.m3u8
+#EXTINF:-1 tvg-id="5411" tvg-logo="https://i.imgur.com/aEbznVs.png" group-title="¡Fútbol!", ESPN México
+http://45.5.118.139:8000/play/a06x/index.m3u8
+#EXTINF:-1 tvg-id="5412" tvg-logo="https://i.imgur.com/OQaOlrf.png" group-title="¡Fútbol!", ESPN 2 México
+http://45.5.118.139:8000/play/a06y/index.m3u8
+#EXTINF:-1 tvg-id="1413" tvg-logo="https://i.imgur.com/AebmQkf.png" group-title="¡Fútbol!", ESPN 3 México
+http://45.5.118.139:8000/play/a06w/index.m3u8
+#EXTINF:-1 tvg-id="0441" tvg-logo="https://i.imgur.com/tGSegwf.png" group-title="¡Fútbol!", TUDN México
+http://45.5.118.139:8000/play/a05p/index.m3u8
+#EXTINF:-1 tvg-id="1409" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0409.png" group-title="¡Fútbol!", TyC Sports Argentina
+http://181.66.249.246:8000/play/a017/index.m3u8
+#EXTINF:-1 tvg-id="0409" tvg-logo="https://i.imgur.com/GR5yP8t.png" group-title="¡Fútbol!", TyC Sports Latinoamérica
+http://45.186.254.75:8000/play/a08n/index.m3u8
+#EXTINF:-1 tvg-id="0446" tvg-logo="https://i.imgur.com/QlCpUjz.png" group-title="¡Fútbol!", Golf Channel Latinoamérica
+http://45.185.163.75:8000/play/a0fo/index.m3u8
+#EXTINF:-1 tvg-id="0322" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0322.png" group-title="¡Fútbol!", Via X eSports
+http://190.60.59.60:8000/play/a0o8/index.m3u8
+#EXTINF:-1 tvg-id="0429" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="¡Fútbol!", Win Sports Colombia
+http://152.231.29.139:8000/play/a0g4/index.m3u8
+#EXTINF:-1 tvg-id="0430" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="¡Fútbol!", Win+ Fútbol Colombia
+http://190.14.230.70:8000/play/a058/index.m3u8
+#EXTINF:-1 tvg-id="0808" tvg-logo="https://i.imgur.com/mH0qNJF.png" group-title="Cine & series", A&E
+http://138.121.15.230:9002/A&E/index.m3u8
+#EXTINF:-1 tvg-id="0836" tvg-logo="https://i.imgur.com/eIqVLpG.png" group-title="Cine & series", AMC
+https://streaming.onnethn.com/AMC/playlist.m3u8
+#EXTINF:-1 tvg-id="0619" tvg-logo="https://i.imgur.com/KNH86Pb.png" group-title="Cine & series", AMC Series
+https://cablered.iptvperu.tv:1936/cablered/amc_series.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="1847" tvg-logo="https://i.imgur.com/SEAq1Zo.png" group-title="Cine & series", AXN
+https://streaming.onnethn.com/AXN_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="0828" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0828.png" group-title="Cine & series", Cine Latino
+http://45.185.163.75:8000/play/a0cj/index.m3u8
+#EXTINF:-1 tvg-id="0846" tvg-logo="https://i.imgur.com/2SFbCY0.png" group-title="Cine & series", Cinecanal
+https://streaming.onnethn.com/CINECANAL_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="2840" tvg-logo="https://i.imgur.com/jQN8dGw.png" group-title="Cine & series", Cinemax
+https://streaming.onnethn.com/CINEMAX/playlist.m3u8
+#EXTINF:-1 tvg-id="0858" tvg-logo="https://i.imgur.com/dSKg63W.png" group-title="Cine & series", Claro Cinema
+http://45.182.22.53:8000/play/a0b1/index.m3u8
+#EXTINF:-1 tvg-id="0802" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0802.png" group-title="Cine & series", DHE
+https://cablered.iptvperu.tv:1936/cablered/dhe_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0622" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0622.png" group-title="Cine & series", Europa Europa
+http://38.224.231.176:8000/play/a07f/index.m3u8
+#EXTINF:-1 tvg-id="0851" tvg-logo="https://i.imgur.com/Q5AhJrY.png" group-title="Cine & series", Film & Arts
+http://179.1.210.206:8097/play/a06q/index.m3u8
+#EXTINF:-1 tvg-id="0811" tvg-logo="https://i.imgur.com/BBneTyq.png" group-title="Cine & series", FX
+https://cablered.iptvperu.tv:1936/cablered/fx_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0806" tvg-logo="https://i.imgur.com/AJyvFDv.png" group-title="Cine & series", Sony Channel
+https://streaming.onnethn.com/SONY_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="0810" tvg-logo="https://i.imgur.com/9atrqOq.png" group-title="Cine & series", Sony Movies
+http://177.234.218.66:8084/play/a07l/index.m3u8
+#EXTINF:-1 tvg-id="0829" tvg-logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/518.png" group-title="Cine & series", Space
+https://streaming.onnethn.com/SPACE_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="3801" tvg-logo="https://i.imgur.com/9XM4AEC.png" group-title="Cine & series", Star Channel
+https://streaming.onnethn.com/STAR_CHANNEL/playlist.m3u8
+#EXTINF:-1 tvg-id="1834" tvg-logo="https://i.imgur.com/Cb2W5QY.png" group-title="Cine & series", Studio Universal
+https://streaming.onnethn.com/STUDIO_UNIVERSAL_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="0807" tvg-logo="https://i.imgur.com/vtGCzlq.png" group-title="Cine & series", TCM
+https://streaming.onnethn.com/TCM_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="0805" tvg-logo="https://i.imgur.com/n0jeyY2.png" group-title="Cine & series", TNT
+https://cablered.iptvperu.tv:1936/cablered/tnt_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0833" tvg-logo="https://i.imgur.com/Q0Bm7js.png" group-title="Cine & series", TNT Series
+https://streaming.onnethn.com/TNT_SERIES/playlist.m3u8
+#EXTINF:-1 tvg-id="2804" tvg-logo="https://i.imgur.com/qLTp2jn.png" group-title="Cine & series", Universal TV
+https://cablered.iptvperu.tv:1936/cablered/universalchannel_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0809" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0809.png" group-title="Cine & series", USA Network
+https://cablered.iptvperu.tv:1936/cablered/usa.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="0832" tvg-logo="https://i.imgur.com/3oXslzy.png" group-title="Cine & series", Warner Channel
+http://38.134.250.110:8000/play/a029/index.m3u8
+#EXTINF:-1 tvg-id="0324" tvg-logo="https://i.imgur.com/4rAj1Wj.png" group-title="Kids", Cartoonito
+https://cablered.iptvperu.tv:1936/cablered/Cartoonito/playlist.m3u8
+#EXTINF:-1 tvg-id="0305" tvg-logo="https://i.imgur.com/nU0dGRJ.png" group-title="Kids", Cartoon Network
+https://cablered.iptvperu.tv:1936/cablered/cartoonnetwork_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0323" tvg-logo="https://i.imgur.com/aQoAV77.png" group-title="Kids", Discovery Kids
+https://cablered.iptvperu.tv:1936/cablered/discoverykids_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0316" tvg-logo="https://i.imgur.com/vsR8kLn.png" group-title="Kids", Baby TV
+https://streaming.onnethn.com/BABY_TV/playlist.m3u8
+#EXTINF:-1 tvg-id="0304" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0304.png" group-title="Kids", Disney Channel
+https://cablered.iptvperu.tv:1936/cablered/disneychannel_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0311" tvg-logo="https://foros.forounivers.com/uploads/monthly_2024_08/small.disneyjr.png.bbcff297cf62aca4b39b523aa15a355e.png" group-title="Kids", Disney Jr.
+https://cablered.iptvperu.tv:1936/cablered/disneyjunior_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0303" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0303.png" group-title="Kids", Nickelodeon
+http://190.93.224.42/NICK/index.m3u8
+#EXTINF:-1 tvg-id="0307" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0307.png" group-title="Kids", Nick Jr.
+https://streaming.onnethn.com/NICK_JR/playlist.m3u8
+#EXTINF:-1 tvg-id="0309" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0309.png" group-title="Kids", Dreamworks
+https://cablered.iptvperu.tv:1936/cablered/dreamworks.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="0317" tvg-logo="https://i.imgur.com/yxqYnSA.png" group-title="Kids", Plim Plim
+https://cablered.iptvperu.tv:1936/cablered/plimplim.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="0308" tvg-logo="https://i.imgur.com/24jtSNy.png" group-title="Kids", Tooncast
+https://cablered.iptvperu.tv:1936/Cablered/Tooncast/playlist.m3u8
+#EXTINF:-1 tvg-id="0306" tvg-logo="https://i.imgur.com/0Tz5nDx.png" group-title="Kids", ZooMoo
+https://cablered.iptvperu.tv:1936/cablered/zoomoo_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0612" tvg-logo="https://i.imgur.com/yYsiGHE.png" group-title="Novelas", Kanal D Drama
+https://cablered.iptvperu.tv:1936/cablered/kanald_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0613" tvg-logo="https://i.imgur.com/drH1w9L.png" group-title="Novelas", Pasiones
+https://streaming.onnethn.com/PASIONES/playlist.m3u8
+#EXTINF:-1 tvg-id="0835" tvg-logo="https://i.imgur.com/jbWJHKU.png" group-title="Novelas", TNT Novelas
+https://cablered.iptvperu.tv:1936/cablered/tntnovelas_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0631" tvg-logo="https://i.imgur.com/SMQtn2p.png" group-title="Novelas", Corazón
+http://190.108.90.142:8000/play/a03f/index.m3u8
+#EXTINF:-1 tvg-id="0705" tvg-logo="https://i.imgur.com/wBM7qjB.png" group-title="Cultura", Animal Planet
+https://streaming.onnethn.com/ANIMAL_PLANET_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="2701" tvg-logo="https://i.imgur.com/I1WWAPe.png" group-title="Cultura", Discovery Channel
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
+#EXTINF:-1 tvg-id="1604" tvg-logo="https://i.imgur.com/vm0mZUl.png" group-title="Cultura", Discovery ID
+https://streaming.onnethn.com/ID/playlist.m3u8
+#EXTINF:-1 tvg-id="0703" tvg-logo="https://i.imgur.com/6l1wdJA.png" group-title="Cultura", Discovery Science
+https://cablered.iptvperu.tv:1936/cablered/discoveryscience_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0704" tvg-logo="https://i.imgur.com/4GLSKZO.png" group-title="Cultura", Discovery Theater
+http://45.186.254.75:8000/play/a0fp/index.m3u8
+#EXTINF:-1 tvg-id="1708" tvg-logo="https://i.imgur.com/gG9msEM.png" group-title="Cultura", Discovery TLC
+https://streaming.onnethn.com/TLC/playlist.m3u8
+#EXTINF:-1 tvg-id="0602" tvg-logo="https://i.imgur.com/fOhvKMq.png" group-title="Cultura", Discovery Turbo
+https://streaming.onnethn.com/DISCOVERY_TURBO/playlist.m3u8
+#EXTINF:-1 tvg-id="0607" tvg-logo="https://i.imgur.com/jcM76YH.png" group-title="Cultura", Discovery World
+http://38.190.100.202:8000/play/a05w/index.m3u8
+#EXTINF:-1 tvg-id="2706" tvg-logo="https://i.imgur.com/sC2tH5r.png" group-title="Cultura", History Channel
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
+#EXTINF:-1 tvg-id="0707" tvg-logo="https://i.imgur.com/2Wv9SEz.png" group-title="Cultura", History 2
+http://tvdirect.lat:8080/live/JRRAFAEL/MAGUIEOP/400974.m3u8
+#EXTINF:-1 tvg-id="0605" tvg-logo="https://i.imgur.com/vOft2rw.png" group-title="Cultura", Love Nature
+https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
+#EXTINF:-1 tvg-id="0702" tvg-logo="https://i.imgur.com/kjkBhvk.png" group-title="Cultura", National Geographic
+https://cablered.iptvperu.tv:1936/cablered/natgeo_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0614" tvg-logo="https://i.imgur.com/4G2mhlo.png" group-title="Cultura", Sun Channel
+http://187.102.210.46/sunchannel/index.m3u8
+#EXTINF:-1 tvg-id="0601" tvg-logo="https://i.imgur.com/ySbslmv.png" group-title="Entretenimiento", Discovery H&H
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
+#EXTINF:-1 tvg-id="0630" tvg-logo="https://images.pluto.tv/channels/646cce4d1593940008a33f09/colorLogoPNG.png" group-title="Entretenimiento", Azteca Internacional
+http://201.174.175.3:8000/play/a0m5/index.m3u8
+#EXTINF:-1 tvg-id="0603" tvg-logo="https://i.imgur.com/EVDiBBV.png" group-title="Entretenimiento", HGTV
+https://cablered.iptvperu.tv:1936/cablered/HGTV_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0857" tvg-logo="https://images.pluto.tv/channels/68224482c5d53e1351aaf2f2/colorLogoPNG.png" group-title="Entretenimiento", Canal Claro
+http://45.182.22.53:8000/play/a07r/index.m3u8
+#EXTINF:-1 tvg-id="0850" tvg-logo="https://i.imgur.com/oY3MMaI.png" group-title="Variados", Adult Swim
+https://cablered.iptvperu.tv:1936/cablered/adultswing_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0812" tvg-logo="https://i.imgur.com/pjlewV7.png" group-title="Variados", Comedy Central
+https://streaming.onnethn.com/COMEDY_CENTRAL_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="0606" tvg-logo="https://i.imgur.com/5BcUi3F.png" group-title="Variados", E! Entertainment
+https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8
+#EXTINF:-1 tvg-id="0610" tvg-logo="https://i.imgur.com/1690j6X.png" group-title="Variados", El Gourmet
+https://cablered.iptvperu.tv:1936/cablered/elgourmet.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="0608" tvg-logo="https://i.imgur.com/3c0lrk0.png" group-title="Variados", Food Network
+https://cablered.iptvperu.tv:1936/cablered/foodnetwork_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0609" tvg-logo="https://i.imgur.com/SqOjCic.png" group-title="Variados", Lifetime
+http://177.234.218.66:8084/play/a081/index.m3u8
+#EXTINF:-1 tvg-id="0615" tvg-logo="https://i.imgur.com/oMG3odj.png" group-title="Variados", Telemundo Internacional
+https://cablered.iptvperu.tv:1936/cablered/telemundo_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0001" tvg-logo="https://i.imgur.com/JVbpSxr.png" group-title="Variados", Movistar Plus Perú
+http://190.108.83.69:8000/play/a086/index.m3u8
+#EXTINF:-1 tvg-id="0204" tvg-logo="https://i.imgur.com/leLnSKw.png" group-title="Noticias", Telesur
+https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
+#EXTINF:-1 tvg-id="0217" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0217.png" group-title="Noticias", FOX News Channel
+http://138.121.15.230:9002/FOX-NEWS
