@@ -195,9 +195,6 @@ https://jmp2.uk/plu-652e922db4b047000825f975.m3u8
 #EXTINF:-1 tvg-id="mx0006" tvg-logo="https://i.imgur.com/OcQW9uN.png" group-title="MÉXICO", Canal 6 Multimedios
 https://mdstrm.com/live-stream-playlist/5f2d9d6ff17144074bd8a284.m3u8
 
-#EXTINF:-1 tvg-id="mx0010" tvg-logo="https://i.imgur.com/NINFt3F.png" group-title="MÉXICO", N+ Foro
-http://tvdirect.lat:8080/live/JRRAFAEL/MAGUIEOP/357580.m3u8
-
 #EXTINF:-1 tvg-id="4837" tvg-logo="https://i.imgur.com/ILsOgIY.png" group-title="MÉXICO", Las Estrellas
 https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8
 
