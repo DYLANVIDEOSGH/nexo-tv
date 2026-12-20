@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://puticastillo.github.io/EPGCL/vilma/public/guia-de-programacion.xml"
+#EXTM3U url-tvg="https://puticastillo.github.io/EPGCL/vilma/public/guia-de-programacion.xml.gz"
 #EXTINF:-1 tvg-id="pe0009" tvg-logo="https://i.imgur.com/xbgEdK7.png" group-title="Perú", Willax
 http://190.93.224.42/WILLAX/index.m3u8
 #EXTINF:-1 tvg-id="pe0002" tvg-logo="https://i.imgur.com/RouRM0N.png" group-title="Perú", Latina
@@ -261,51 +261,51 @@ http://190.60.59.60:8000/play/a0o8/index.m3u8
 http://152.231.29.139:8000/play/a0g4/index.m3u8
 #EXTINF:-1 tvg-id="0430" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="¡Fútbol!", Win+ Fútbol Colombia
 http://190.14.230.70:8000/play/a058/index.m3u8
-#EXTINF:-1 tvg-id="0808" tvg-logo="https://i.imgur.com/mH0qNJF.png" group-title="Cine y Series", A&E
+#EXTINF:-1 tvg-id="0808" tvg-logo="https://i.imgur.com/mH0qNJF.png" group-title="Cine & Series", A&E
 http://138.121.15.230:9002/A&E/index.m3u8
-#EXTINF:-1 tvg-id="0836" tvg-logo="https://i.imgur.com/eIqVLpG.png" group-title="Cine y Series", AMC
+#EXTINF:-1 tvg-id="0836" tvg-logo="https://i.imgur.com/eIqVLpG.png" group-title="Cine & Series", AMC
 https://streaming.onnethn.com/AMC/playlist.m3u8
-#EXTINF:-1 tvg-id="0619" tvg-logo="https://i.imgur.com/KNH86Pb.png" group-title="Cine y Series", AMC Series
+#EXTINF:-1 tvg-id="0619" tvg-logo="https://i.imgur.com/KNH86Pb.png" group-title="Cine & Series", AMC Series
 https://cablered.iptvperu.tv:1936/cablered/amc_series.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="1847" tvg-logo="https://i.imgur.com/SEAq1Zo.png" group-title="Cine y Series", AXN
+#EXTINF:-1 tvg-id="1847" tvg-logo="https://i.imgur.com/SEAq1Zo.png" group-title="Cine & Series", AXN
 https://streaming.onnethn.com/AXN_HD/playlist.m3u8
-#EXTINF:-1 tvg-id="0828" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0828.png" group-title="Cine y Series", Cine Latino
+#EXTINF:-1 tvg-id="0828" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0828.png" group-title="Cine & Series", Cine Latino
 http://45.185.163.75:8000/play/a0cj/index.m3u8
-#EXTINF:-1 tvg-id="0846" tvg-logo="https://i.imgur.com/2SFbCY0.png" group-title="Cine y Series", Cinecanal
+#EXTINF:-1 tvg-id="0846" tvg-logo="https://i.imgur.com/2SFbCY0.png" group-title="Cine & Series", Cinecanal
 https://streaming.onnethn.com/CINECANAL_HD/playlist.m3u8
-#EXTINF:-1 tvg-id="2840" tvg-logo="https://i.imgur.com/jQN8dGw.png" group-title="Cine y Series", Cinemax
+#EXTINF:-1 tvg-id="2840" tvg-logo="https://i.imgur.com/jQN8dGw.png" group-title="Cine & Series", Cinemax
 https://streaming.onnethn.com/CINEMAX/playlist.m3u8
-#EXTINF:-1 tvg-id="0858" tvg-logo="https://i.imgur.com/dSKg63W.png" group-title="Cine y Series", Claro Cinema
+#EXTINF:-1 tvg-id="0858" tvg-logo="https://i.imgur.com/dSKg63W.png" group-title="Cine & Series", Claro Cinema
 http://45.182.22.53:8000/play/a0b1/index.m3u8
-#EXTINF:-1 tvg-id="0802" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0802.png" group-title="Cine y Series", DHE
+#EXTINF:-1 tvg-id="0802" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0802.png" group-title="Cine & Series", DHE
 https://cablered.iptvperu.tv:1936/cablered/dhe_new/playlist.m3u8
-#EXTINF:-1 tvg-id="0622" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0622.png" group-title="Cine y Series", Europa Europa
+#EXTINF:-1 tvg-id="0622" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0622.png" group-title="Cine & Series", Europa Europa
 http://38.224.231.176:8000/play/a07f/index.m3u8
-#EXTINF:-1 tvg-id="0851" tvg-logo="https://i.imgur.com/Q5AhJrY.png" group-title="Cine y Series", Film & Arts
+#EXTINF:-1 tvg-id="0851" tvg-logo="https://i.imgur.com/Q5AhJrY.png" group-title="Cine & Series", Film & Arts
 http://179.1.210.206:8097/play/a06q/index.m3u8
-#EXTINF:-1 tvg-id="0811" tvg-logo="https://i.imgur.com/BBneTyq.png" group-title="Cine y Series", FX
+#EXTINF:-1 tvg-id="0811" tvg-logo="https://i.imgur.com/BBneTyq.png" group-title="Cine & Series", FX
 https://cablered.iptvperu.tv:1936/cablered/fx_new/playlist.m3u8
-#EXTINF:-1 tvg-id="0806" tvg-logo="https://i.imgur.com/AJyvFDv.png" group-title="Cine y Series", Sony Channel
+#EXTINF:-1 tvg-id="0806" tvg-logo="https://i.imgur.com/AJyvFDv.png" group-title="Cine & Series", Sony Channel
 https://streaming.onnethn.com/SONY_HD/playlist.m3u8
-#EXTINF:-1 tvg-id="0810" tvg-logo="https://i.imgur.com/9atrqOq.png" group-title="Cine y Series", Sony Movies
+#EXTINF:-1 tvg-id="0810" tvg-logo="https://i.imgur.com/9atrqOq.png" group-title="Cine & Series", Sony Movies
 http://177.234.218.66:8084/play/a07l/index.m3u8
-#EXTINF:-1 tvg-id="0829" tvg-logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/518.png" group-title="Cine y Series", Space
+#EXTINF:-1 tvg-id="0829" tvg-logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/518.png" group-title="Cine & Series", Space
 https://streaming.onnethn.com/SPACE_HD/playlist.m3u8
-#EXTINF:-1 tvg-id="3801" tvg-logo="https://i.imgur.com/9XM4AEC.png" group-title="Cine y Series", Star Channel
+#EXTINF:-1 tvg-id="3801" tvg-logo="https://i.imgur.com/9XM4AEC.png" group-title="Cine & Series", Star Channel
 https://streaming.onnethn.com/STAR_CHANNEL/playlist.m3u8
-#EXTINF:-1 tvg-id="1834" tvg-logo="https://i.imgur.com/Cb2W5QY.png" group-title="Cine y Series", Studio Universal
+#EXTINF:-1 tvg-id="1834" tvg-logo="https://i.imgur.com/Cb2W5QY.png" group-title="Cine & Series", Studio Universal
 https://streaming.onnethn.com/STUDIO_UNIVERSAL_HD/playlist.m3u8
-#EXTINF:-1 tvg-id="0807" tvg-logo="https://i.imgur.com/vtGCzlq.png" group-title="Cine y Series", TCM
+#EXTINF:-1 tvg-id="0807" tvg-logo="https://i.imgur.com/vtGCzlq.png" group-title="Cine & Series", TCM
 https://streaming.onnethn.com/TCM_HD/playlist.m3u8
-#EXTINF:-1 tvg-id="0805" tvg-logo="https://i.imgur.com/n0jeyY2.png" group-title="Cine y Series", TNT
+#EXTINF:-1 tvg-id="0805" tvg-logo="https://i.imgur.com/n0jeyY2.png" group-title="Cine & Series", TNT
 https://cablered.iptvperu.tv:1936/cablered/tnt_new/playlist.m3u8
-#EXTINF:-1 tvg-id="0833" tvg-logo="https://i.imgur.com/Q0Bm7js.png" group-title="Cine y Series", TNT Series
+#EXTINF:-1 tvg-id="0833" tvg-logo="https://i.imgur.com/Q0Bm7js.png" group-title="Cine & Series", TNT Series
 https://streaming.onnethn.com/TNT_SERIES/playlist.m3u8
-#EXTINF:-1 tvg-id="2804" tvg-logo="https://i.imgur.com/qLTp2jn.png" group-title="Cine y Series", Universal TV
+#EXTINF:-1 tvg-id="2804" tvg-logo="https://i.imgur.com/qLTp2jn.png" group-title="Cine & Series", Universal TV
 https://cablered.iptvperu.tv:1936/cablered/universalchannel_new/playlist.m3u8
-#EXTINF:-1 tvg-id="0809" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0809.png" group-title="Cine y Series", USA Network
+#EXTINF:-1 tvg-id="0809" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0809.png" group-title="Cine & Series", USA Network
 https://cablered.iptvperu.tv:1936/cablered/usa.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="0832" tvg-logo="https://i.imgur.com/3oXslzy.png" group-title="Cine y Series", Warner Channel
+#EXTINF:-1 tvg-id="0832" tvg-logo="https://i.imgur.com/3oXslzy.png" group-title="Cine & Series", Warner Channel
 http://38.134.250.110:8000/play/a029/index.m3u8
 #EXTINF:-1 tvg-id="0324" tvg-logo="https://i.imgur.com/4rAj1Wj.png" group-title="Kids", Cartoonito
 https://cablered.iptvperu.tv:1936/cablered/Cartoonito/playlist.m3u8
