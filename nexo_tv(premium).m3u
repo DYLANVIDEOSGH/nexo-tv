@@ -392,4 +392,120 @@ http://190.108.83.69:8000/play/a086/index.m3u8
 #EXTINF:-1 tvg-id="0204" tvg-logo="https://i.imgur.com/leLnSKw.png" group-title="Noticias", Telesur
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
 #EXTINF:-1 tvg-id="0217" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0217.png" group-title="Noticias", FOX News Channel
-http://138.121.15.230:9002/FOX-NEWS
+http://138.121.15.230:9002/FOX-NEWS/index.m3u8
+#EXTINF:-1 tvg-id="0206" tvg-logo="https://i.imgur.com/vqflNtQ.png" group-title="Noticias", France 24 en Español
+https://live-evg8.tv360.bitel.com.pe/bitel/france24SRT/playlist.m3u8
+#EXTINF:-1 tvg-id="0209" tvg-logo="https://i.imgur.com/pCSZjza.png" group-title="Noticias", RT en Español
+https://live-evg10.tv360.bitel.com.pe/bitel/rt/playlist.m3u8
+#EXTINF:-1 tvg-id="0202" tvg-logo="https://i.imgur.com/4Nr1qlr.png" group-title="Noticias", CNN Chile
+http://190.119.112.28:8000/play/a08x/index.m3u8
+#EXTINF:-1 tvg-id="0215" tvg-logo="https://i.imgur.com/W0ejlM3.png" group-title="Noticias", CNN International
+https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
+#EXTINF:-1 tvg-id="0210" tvg-logo="https://i.imgur.com/XTmxd1m.png" group-title="Noticias", CNN en Español
+https://streaming.onnethn.com/CNN_ESPANOL/playlist.m3u8
+#EXTINF:-1 tvg-id="0213" tvg-logo="https://i.imgur.com/MZWrnLi.png" group-title="Noticias", Euronews Español
+https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
+#EXTINF:-1 tvg-id="co1001" tvg-logo="https://i.imgur.com/eRPVeOF.png" group-title="Internacional", Caracol Internacional
+http://168.196.127.137:6001/play/a09m/index.m3u8
+#EXTINF:-1 tvg-id="0221" tvg-logo="https://i.imgur.com/sFurJNb.png" group-title="Internacional", CGTN Español
+https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-rakuten/playlist.m3u8
+#EXTINF:-1 tvg-id="0205" tvg-logo="https://i.imgur.com/5D5vXBJ.png" group-title="Internacional", DW en Español
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
+#EXTINF:-1 tvg-id="0116" tvg-logo="https://i.imgur.com/mOXgvgQ.png" group-title="Internacional", TV Chile
+http://45.239.31.254:8000/play/a021/index.m3u8
+#EXTINF:-1 tvg-id="0628" tvg-logo="https://i.imgur.com/z3uP5YY.png" group-title="Religión", Bethel
+https://cablered.iptvperu.tv:1936/cablered/bethel_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0629" tvg-logo="https://i.imgur.com/Vak8IPD.png" group-title="Religión", Canal Luz
+https://cablered.iptvperu.tv:1936/cablered/canalluz/playlist.m3u8
+#EXTINF:-1 tvg-id="0623" tvg-logo="https://i.imgur.com/dj8dHz1.png" group-title="Religión", Enlace
+https://cablered.iptvperu.tv:1936/cablered/enlace_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0625" tvg-logo="https://i.imgur.com/TeFqgVU.png" group-title="Religión", EWTN
+https://cablered.iptvperu.tv:1936/cablered/ewtn/playlist.m3u8
+#EXTINF:-1 tvg-id="0502" tvg-logo="https://i.imgur.com/UAkamTw.png" group-title="Música", MTV
+https://streaming.onnethn.com/MTV/playlist.m3u8
+#EXTINF:-1 tvg-id="0504" tvg-logo="https://i.imgur.com/Xz3ZHdj.png" group-title="Música", HTV
+https://streaming.onnethn.com/HTV/playlist.m3u8
+#EXTINF:-1 tvg-id="0538" tvg-logo="https://i.imgur.com/AZg5OK8.png" group-title="Música", Sin Limites
+http://45.182.22.53:8000/play/a0a3/index.m3u8
+#EXTINF:-1 tvg-id="0503" tvg-logo="https://images.pluto.tv/channels/6868152657543d1f8be4ece3/colorLogoPNG.png" group-title="Música", Concert Channel
+http://45.182.22.53:8000/play/a0c5/index.m3u8
+#EXTINF:-1 tvg-id="0001" tvg-logo="https://i.imgur.com/7vczPd6.png" group-title="Música", QUE Música TV
+https://app.viloud.tv/hls/channel/b2130c20bddedebae377f6ce1f7fcca5.m3u8
+#EXTINF:-1 tvg-id="0516" tvg-logo="https://i.imgur.com/d8ZTUSI.png" group-title="ViX Premium", Bandamax
+https://cablered.iptvperu.tv:1936/cablered/bandamax_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0318" tvg-logo="https://i.imgur.com/8nKxs5V.png" group-title="ViX Premium", BitMe
+https://cablered.iptvperu.tv:1936/cablered/bitme_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0830" tvg-logo="https://i.imgur.com/5qNYRyw.png" group-title="ViX Premium", De Película
+http://187.245.231.227:8000/play/a0v4/index.m3u8
+#EXTINF:-1 tvg-id="0821" tvg-logo="https://i.imgur.com/YSDAO2F.png" group-title="ViX Premium", Golden
+https://streaming.onnethn.com/GOLDEN_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="0823" tvg-logo="https://i.imgur.com/F9Y2vIW.png" group-title="ViX Premium", Golden Edge
+https://cablered.iptvperu.tv:1936/cablered/goldenedge_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0822" tvg-logo="https://i.imgur.com/5sA66eS.png" group-title="ViX Premium", Golden Plus
+http://38.7.197.119:4000/play/a008/index.m3u8
+#EXTINF:-1 tvg-id="0824" tvg-logo="https://i.imgur.com/KDyOPeL.png" group-title="ViX Premium", Golden Premier
+http://45.186.106.207:8000/play/a06v/index.m3u8
+#EXTINF:-1 tvg-id="0837" tvg-logo="https://i.imgur.com/q7cPWEH.png" group-title="ViX Premium", Las Estrellas
+http://190.60.47.182:8000/play/a0dy/index.m3u8
+#EXTINF:-1 tvg-id="0507" tvg-logo="https://i.imgur.com/FpyseUz.png" group-title="ViX Premium", Telehit
+http://177.234.218.66:8084/play/a07s/index.m3u8
+#EXTINF:-1 tvg-id="0508" tvg-logo="https://i.imgur.com/4r6GG0s.png" group-title="ViX Premium", Telehit Música
+http://177.234.218.66:8084/play/a071/index.m3u8
+#EXTINF:-1 tvg-id="0611" tvg-logo="https://i.imgur.com/caDwoaV.png" group-title="ViX Premium", TL Novelas
+https://cablered.iptvperu.tv:1936/cablered/tlnovelas_new/playlist.m3u8
+#EXTINF:-1 tvg-id="0616" tvg-logo="https://i.imgur.com/hzLPW3U.png" group-title="ViX Premium", Univisión
+https://streaming.onnethn.com/UNIVISION/playlist.m3u8
+#EXTINF:-1 tvg-id="0985" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0985.png" group-title="ENT Pack", ENT Channel
+https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="0991" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0991.png" group-title="ENT Pack", ENT Classic
+https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="0989" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0989.png" group-title="ENT Pack", ENT Comedy
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="0990" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0990.png" group-title="ENT Pack", ENT Drama
+https://cdn.40mediagroup.com/live/c7eds/ENT_Drama/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="0988" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0988.png" group-title="ENT Pack", ENT Extreme
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="0987" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0987.png" group-title="ENT Pack", ENT Family
+https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="0992" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0992.png" group-title="ENT Pack", ENT Life
+https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="0986" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0986.png" group-title="ENT Pack", ENT Movies
+https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="1813" tvg-logo="https://i.imgur.com/7u7TwKV.png" group-title="HBO", HBO
+http://38.190.100.202:8000/play/a0bc/index.m3u8
+#EXTINF:-1 tvg-id="1814" tvg-logo="https://i.imgur.com/w6kLONX.png" group-title="HBO", HBO 2
+http://38.190.100.202:8000/play/a04d/index.m3u8
+#EXTINF:-1 tvg-id="0816" tvg-logo="https://i.imgur.com/VhxYQBI.png" group-title="HBO", HBO Family
+http://38.190.100.202:8000/play/a0ba/index.m3u8
+#EXTINF:-1 tvg-id="0818" tvg-logo="https://i.imgur.com/qDcQFGf.png" group-title="HBO", HBO Mundi
+http://38.190.100.202:8000/play/a07q/index.m3u8
+#EXTINF:-1 tvg-id="0819" tvg-logo="https://i.imgur.com/tzQ1bln.png" group-title="HBO", HBO Pop
+http://38.190.100.202:8000/play/a017/index.m3u8
+#EXTINF:-1 tvg-id="0817" tvg-logo="https://i.imgur.com/XphkcEm.png" group-title="HBO", HBO Signature
+http://38.190.100.202:8000/play/a06r/index.m3u8
+#EXTINF:-1 tvg-id="0820" tvg-logo="https://i.imgur.com/Tp7Um8p.png" group-title="HBO", HBO Xtreme
+http://38.190.100.202:8000/play/a01d/index.m3u8
+#EXTINF:-1 tvg-id="0815" tvg-logo="https://i.imgur.com/TQjOeKO.png" group-title="HBO", HBO+ Plus
+http://38.190.100.202:8000/play/a0bd/index.m3u8
+#EXTINF:-1 tvg-id="0841" tvg-logo="https://i.imgur.com/6xhXrdF.png" group-title="Universal+", Universal Cinema
+http://38.190.100.202:8000/play/a04z/index.m3u8
+#EXTINF:-1 tvg-id="0845" tvg-logo="https://i.imgur.com/8JlhIEs.png" group-title="Universal+", Universal Comedy
+http://38.190.100.202:8000/play/a04s/index.m3u8
+#EXTINF:-1 tvg-id="0842" tvg-logo="https://i.imgur.com/XEk5oMR.png" group-title="Universal+", Universal Crime
+http://38.190.100.202:8000/play/a05s/index.m3u8
+#EXTINF:-1 tvg-id="0844" tvg-logo="https://i.imgur.com/6H9Rwir.png" group-title="Universal+", Universal Premiere
+http://38.190.100.202:8000/play/a04p/index.m3u8
+#EXTINF:-1 tvg-id="0843" tvg-logo="https://i.imgur.com/0iFaYx9.png" group-title="Universal+", Universal Reality
+http://38.190.100.202:8000/play/a04r/index.m3u8
+#EXTINF:-1 tvg-id="0856" tvg-logo="https://i.imgur.com/iQ5gVNx.png" group-title="Atresplayer", Antena 3 Internacional
+http://168.196.127.137:6001/play/a03m/index.m3u8
+#EXTINF:-1 tvg-id="0618" tvg-logo="https://i.imgur.com/kbh0Tn9.png" group-title="Atresplayer", A3Series
+http://168.196.127.137:6001/play/a03s/index.m3u8
+#EXTINF:-1 tvg-id="1710" tvg-logo="https://i.imgur.com/axnmhbG.png" group-title="Atresplayer", Hola TV
+http://168.196.127.137:6001/play/a03q/index.m3u8
+#EXTINF:-1 tvg-id="0636" tvg-logo="https://i.imgur.com/URuaRAx.png" group-title="RTVE Play+", TVE Internacional
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_dvr_1080.m3u8
+#EXTINF:-1 tvg-id="0637" tvg-logo="https://i.imgur.com/QMQNovE.png" group-title="RTVE Play+", Star TVE
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8
+#EXTINF:-1 tvg-id="0218" tvg-logo="https://i.imgur.com/cc5r5b7.png" group-title="RTVE Play+", 24 Horas
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/24h/live.livx/playlist.m3u8
