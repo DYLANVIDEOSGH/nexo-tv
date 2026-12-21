@@ -1,4 +1,4 @@
-name: Compilar Nexo TV APK
+name: Compilar Nexo TV v1.0
 
 on:
   push:
@@ -8,36 +8,54 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
 
-      - name: Configurar Java 17
+      - name: Instalar Python 3.10
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Instalar Java 17 (requerido por Android SDK)
         uses: actions/setup-java@v4
         with:
-          java-version: '17'
           distribution: 'temurin'
+          java-version: '17'
 
-      - name: Configurar Android SDK
+      - name: Instalar Android SDK
         uses: android-actions/setup-android@v3
 
-      - name: Generar proyecto Nexo TV automáticamente
+      - name: Aceptar licencias e instalar paquetes del SDK
         run: |
-          chmod +x generar_proyecto.sh
-          ./generar_proyecto.sh
+          yes | sdkmanager --licenses || true
+          sdkmanager "platform-tools" "platforms;android-33" "build-tools;33.0.2"
 
-      - name: Compilar APK Release
-        run: gradle assembleRelease
-
-      - name: Firmar APK (Listo para 2027)
+      - name: Instalar dependencias de Linux
         run: |
-          keytool -genkey -v -keystore nexo_release.jks -keyalg RSA -keysize 2048 -validity 10000 -alias nexotv -storepass nexotv2026 -keypass nexotv2026 -dname "CN=NexoTV, OU=Media, O=Nexo, L=Lima, S=Lima, C=PE"
-          BUILD_TOOLS=$(ls -d $ANDROID_HOME/build-tools/* | tail -n 1)
-          $BUILD_TOOLS/zipalign -v -p 4 app/build/outputs/apk/release/app-release-unsigned.apk nexo_tv_aligned.apk
-          $BUILD_TOOLS/apksigner sign --ks nexo_release.jks --ks-pass pass:nexotv2026 --key-pass pass:nexotv2026 --out nexo_tv.apk nexo_tv_aligned.apk
+          sudo apt-get update
+          sudo apt-get install -y \
+            git zip unzip python3-pip \
+            autoconf libtool pkg-config zlib1g-dev \
+            libncurses5-dev libncursesw5-dev libtinfo5 \
+            cmake libffi-dev libssl-dev
 
-      - name: Subir APK listo para descargar
+      - name: Instalar Buildozer y Cython
+        run: |
+          pip install --upgrade pip
+          pip install buildozer cython==0.29.33
+
+      - name: Compilar APK Nexo TV v1.0
+        env:
+          ANDROID_HOME: ${{ env.ANDROID_SDK_ROOT }}
+        run: |
+          yes | buildozer -v android debug
+          cp bin/*.apk bin/Nexo_TV_v1.0.apk
+
+      - name: Subir APK
         uses: actions/upload-artifact@v4
         with:
-          name: Nexo TV (v1.0)
-          path: nexo_tv.apk
+          name: Nexo_TV_v1.0
+          path: bin/Nexo_TV_v1.0.apk
+concurrency: 
