@@ -1,5 +1,13 @@
 # VibeChannels 🔵
 
+<p align="center">
+  <a href="https://github.com/DYLANVIDEOSGH/vibe-channels"> <img src="https://i.imgur.com/yqZ1Y7I.png" width="50%" height="50%"> </a>
+</p>
+
+<h2 align="center">
+  ⬇️ Grupo de Telegram ⬇️ <a href="https://t.me/dylanvideostg">DYLANVIDEOS</a>
+</h2>
+
 TV 📺 and Radio 📻 free from Latin America 🌎 like Peru 🇵🇪 Chile 🇨🇱 Argentina 🇦🇷 Colombia 🇨🇴 etc. ➕
 
 ---
