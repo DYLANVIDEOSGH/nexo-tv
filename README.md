@@ -6,7 +6,7 @@
   Grupo de Telegram: <a href="https://t.me/dylanvideostg">ENTRA AQUÍ</a>
 </h2>
 
-TV 📺 y Radio 📻 gratis para Latin America 🌎 como Peru 🇵🇪 Chile 🇨🇱 Argentina 🇦🇷 Colombia 🇨🇴 etc. ➕
+TV 📺 y Radio 📻 gratis para Latin America 🌎 como Perú 🇵🇪 Chile 🇨🇱 Argentina 🇦🇷 Colombia 🇨🇴 etc. ➕
 
 ---
 
