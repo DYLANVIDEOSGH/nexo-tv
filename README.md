@@ -3,7 +3,7 @@
 </p>
 
 <h2 align="center">
-  Grupo de Telegram: <a href="https://t.me/dylanvideostg">ENTRA AQUÍ</a>
+  Grupo de Telegram: <a href="https://t.me/dylanvideostg">AQUÍ</a>
 </h2>
 
 TV 📺 y Radio 📻 gratis para Latin America 🌎 como Perú 🇵🇪 Chile 🇨🇱 Argentina 🇦🇷 Colombia 🇨🇴 etc. ➕
