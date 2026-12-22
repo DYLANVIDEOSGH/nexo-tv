@@ -1,5 +1,3 @@
-# VibeChannels 🔵
-
 <p align="center">
   <a href="https://github.com/DYLANVIDEOSGH/vibe-channels"> <img src="https://i.imgur.com/17pa6Uh.png" width="50%" height="50%"> </a>
 </p>
