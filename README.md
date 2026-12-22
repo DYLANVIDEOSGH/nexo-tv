@@ -12,7 +12,7 @@ TV 📺 y Radio 📻 gratis para Latin America 🌎 como Perú 🇵🇪 Chile �
 
 ## 🔗 Donde ver
 
-Puedes ver en IPTV como Android, iOS, Smart TV,etc.
+Puedes ver en IPTV como Android, iOS, Smart TV, etc.
 
 **App (solo android) 📱**'Próximamente...`
 |
@@ -22,5 +22,5 @@ Puedes ver en IPTV como Android, iOS, Smart TV,etc.
 ## ️ ️ ¿Cómo usarlos? ❓
 
 1️️ Copie uno de los enlaces M3U de la tabla anterior.
-2️️ Péguelo en su reproductor de IPTV (TiviMate, OTT Navigator, VLC. etc.).
+2️️ Péguelo en su reproductor de IPTV (TiviMate, OTT Navigator, VLC. etc.)
 3️️ ¡y listo ✅ para disfrutar! (incluye EPG automática)
