@@ -1,28 +1,28 @@
 # VibeChannels 🔵
 
 <p align="center">
-  <a href="https://github.com/DYLANVIDEOSGH/vibe-channels"> <img src="https://i.imgur.com/yqZ1Y7I.png" width="50%" height="50%"> </a>
+  <a href="https://github.com/DYLANVIDEOSGH/vibe-channels"> <img src="https://i.imgur.com/17pa6Uh.png" width="50%" height="50%"> </a>
 </p>
 
 <h2 align="center">
-  ⬇️ Grupo de Telegram ⬇️ <a href="https://t.me/dylanvideostg">DYLANVIDEOS</a>
+  ⬇️ Telegram ⬇️ <a href="https://t.me/dylanvideostg">AQUÍ</a>
 </h2>
 
-TV 📺 and Radio 📻 free from Latin America 🌎 like Peru 🇵🇪 Chile 🇨🇱 Argentina 🇦🇷 Colombia 🇨🇴 etc. ➕
+TV 📺 y Radio 📻 gratis para Latin America 🌎 como Peru 🇵🇪 Chile 🇨🇱 Argentina 🇦🇷 Colombia 🇨🇴 etc. ➕
 
 ---
 
-## 🔗 Where to see
+## 🔗 Donde ver
 
-You can watch on IPTV like Android, iOS, Smart TV, etc.
+Puedes ver en IPTV como Android, iOS, Smart TV,etc.
 
-**App (android Only) 📱**'Coming soon...`
+**App (solo android) 📱**'Próximamente...`
 |
 
 --
 
-##️️ How to use them? ❓
+## ️ ️ ¿Cómo usarlos? ❓
 
-1️️ Copy one of the M3U links from the table above.
-2️️ Paste it on your IPTV player (TiviMate, OTT Navigator, VLC. etc.).
-3️️ and Ready ✅ to enjoy! (includes automatic EPG)
+1️️ Copie uno de los enlaces M3U de la tabla anterior.
+2️️ Péguelo en su reproductor de IPTV (TiviMate, OTT Navigator, VLC. etc.).
+3️️ ¡y listo ✅ para disfrutar! (incluye EPG automática)
