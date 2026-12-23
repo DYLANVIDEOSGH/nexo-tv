@@ -16,7 +16,7 @@ http://190.93.224.42/AMERICA-TV/index.m3u8
 http://190.93.224.42/PANAMERICANA/index.m3u8
 
 #EXTINF:-1 tvg-id="pe0007" tvg-logo="https://i.imgur.com/ZLPPVn9.png" group-title="Perú", Canal N
-http://181.176.20.167:9050/play/a0pm/index.m3u8
+http://38.52.200.209:8000/play/a0a1/index.m3u8
 
 #EXTINF:-1 tvg-id="pe0005" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0005.png" group-title="Perú", TV Perú
 http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8
@@ -340,7 +340,7 @@ http://38.190.100.202:8000/play/a03c/index.m3u8
 http://38.190.100.202:8000/play/a013/index.m3u8
 
 #EXTINF:-1 tvg-id="0001" tvg-logo="https://i.imgur.com/nxpA3OX.png" group-title="¡Fútbol!", Movistar Deportes Perú
-http://181.176.20.167:9050/play/a0pj/index.m3u8
+http://38.52.200.209:8000/play/a08q/index.m3u8
 
 #EXTINF:-1 tvg-id="0403" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0403.png" group-title="¡Fútbol!", TNT Sports Chile
 http://38.252.208.34:40000/play/a0se/index.m3u8
@@ -568,7 +568,7 @@ http://177.234.218.66:8084/play/a081/index.m3u8
 https://cablered.iptvperu.tv:1936/cablered/telemundo_new/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0001" tvg-logo="https://i.imgur.com/JVbpSxr.png" group-title="Variados", Movistar Plus Perú
-http://181.176.20.167:9050/play/a0pk/index.m3u8
+http://38.52.200.209:8000/play/a0be/index.m3u8
 
 #EXTINF:-1 tvg-id="0204" tvg-logo="https://i.imgur.com/leLnSKw.png" group-title="Noticias", Telesur
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
