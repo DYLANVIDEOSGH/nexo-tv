@@ -391,7 +391,7 @@ https://cablered.iptvperu.tv:1936/cablered/amc_series.stream/playlist.m3u8
 https://streaming.onnethn.com/AXN_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0828" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0828.png" group-title="Cine & Series", Cine Latino
-http://45.185.163.75:8000/play/a0cj/index.m3u8
+https://streaming.onnethn.com/CINE_LATINO/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0846" tvg-logo="https://i.imgur.com/2SFbCY0.png" group-title="Cine & Series", Cinecanal
 https://streaming.onnethn.com/CINECANAL_HD/playlist.m3u8
@@ -409,7 +409,7 @@ https://cablered.iptvperu.tv:1936/cablered/dhe_new/playlist.m3u8
 http://38.224.231.176:8000/play/a07f/index.m3u8
 
 #EXTINF:-1 tvg-id="0851" tvg-logo="https://i.imgur.com/Q5AhJrY.png" group-title="Cine & Series", Film & Arts
-http://179.1.210.206:8097/play/a06q/index.m3u8
+ https://streaming.onnethn.com/FILM_ARTS/playlist.m3u8https://streaming.onnethn.com/FILM_ARTS/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0811" tvg-logo="https://i.imgur.com/BBneTyq.png" group-title="Cine & Series", FX
 https://cablered.iptvperu.tv:1936/cablered/fx_new/playlist.m3u8
@@ -580,7 +580,7 @@ http://138.121.15.230:9002/FOX-NEWS/index.m3u8
 https://live-evg8.tv360.bitel.com.pe/bitel/france24SRT/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0209" tvg-logo="https://i.imgur.com/pCSZjza.png" group-title="Noticias", RT en Español
-https://live-evg10.tv360.bitel.com.pe/bitel/rt/playlist.m3u8
+https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0202" tvg-logo="https://i.imgur.com/4Nr1qlr.png" group-title="Noticias", CNN Chile
 http://190.119.112.28:8000/play/a08x/index.m3u8
@@ -604,7 +604,7 @@ https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-r
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 
 #EXTINF:-1 tvg-id="0116" tvg-logo="https://i.imgur.com/mOXgvgQ.png" group-title="Internacional", TV Chile
-http://45.239.31.254:8000/play/a021/index.m3u8
+https://streaming.onnethn.com/TV_CHILE/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0628" tvg-logo="https://i.imgur.com/z3uP5YY.png" group-title="Religión", Bethel
 https://cablered.iptvperu.tv:1936/cablered/bethel_new/playlist.m3u8
