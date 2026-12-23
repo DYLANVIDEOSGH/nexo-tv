@@ -16,7 +16,7 @@ http://190.93.224.42/AMERICA-TV/index.m3u8
 http://190.93.224.42/PANAMERICANA/index.m3u8
 
 #EXTINF:-1 tvg-id="pe0007" tvg-logo="https://i.imgur.com/ZLPPVn9.png" group-title="Perú", Canal N
-http://38.52.200.209:8000/play/a0a1/index.m3u8
+http://38.211.62.238:2002/play/a003/index.m3u8
 
 #EXTINF:-1 tvg-id="pe0005" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0005.png" group-title="Perú", TV Perú
 http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8
