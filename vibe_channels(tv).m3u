@@ -148,25 +148,25 @@ http://186.33.57.100:8000/play/a27o/index.m3u8
 https://stream1.bitred.cl/ntn24/index.m3u8
 
 #EXTINF:-1 tvg-id="co0003" tvg-logo="https://i.imgur.com/PAYs33u.png" group-title="Colombia", Canal 1
-http://181.119.67.133:8888/play/a038/index.m3u8
+http://179.1.202.34:45000/play/a0ky/index.m3u8
 
 #EXTINF:-1 tvg-id="co0001" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0001.png" group-title="Colombia", Caracol
-http://181.119.67.133:8888/play/a023/index.m3u8
+http://179.1.202.34:45000/play/a0kv/index.m3u8
 
 #EXTINF:-1 tvg-id="co0002" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0002.png" group-title="Colombia", Canal RCN
-http://181.119.67.133:8888/play/a04o/index.m3u8
+http://179.1.202.34:45000/play/a0kw/index.m3u8
 
 #EXTINF:-1 tvg-id="co0010" tvg-logo="https://i.imgur.com/KEHTmee.png" group-title="Colombia", City TV
-http://181.119.67.133:8888/play/a03d/index.m3u8
+http://38.134.250.110:8000/play/a00z/index.m3u8
 
 #EXTINF:-1 tvg-id="co0004" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0004.png" group-title="Colombia", Señal Colombia
 https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="co0006" tvg-logo="https://i.imgur.com/BaVUca9.png" group-title="Colombia", Teleantioquia
-http://181.119.67.133:8888/play/a03f/index.m3u8
+http://38.134.250.110:8000/play/a012/index.m3u8
 
 #EXTINF:-1 tvg-id="co0015" tvg-logo="https://i.imgur.com/FiH4Bwk.png" group-title="Colombia", Telecaribe
-http://181.119.67.133:8888/play/a03l/index.m3u8
+http://38.134.250.110:8000/play/a013/index.m3u8
 
 #EXTINF:-1 tvg-id="co0007" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0007.png" group-title="Colombia", Telepacifico
 https://live-edge-par-1.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC021/live-telepacifico/index.m3u8
