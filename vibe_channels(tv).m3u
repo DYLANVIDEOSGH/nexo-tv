@@ -112,13 +112,13 @@ http://190.60.60.114:8000/play/a00r/index.m3u8
 http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090558&extension=m3u8
 
 #EXTINF:-1 tvg-id="ar0005" tvg-logo="https://i.imgur.com/UsEdkaO.png" group-title="Argentina", América TV
-http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090632&extension=m3u8
+https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 
 #EXTINF:-1 tvg-id="ar0004" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0004.png" group-title="Argentina", El Nueve
 http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090564&extension=m3u8
 
 #EXTINF:-1 tvg-id="ar0003" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0003.png" group-title="Argentina", El Trece
-http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090590&extension=m3u8
+https://livetrx01.vodgc.net/eltrecetv/index.m3u8
 
 #EXTINF:-1 tvg-id="ar0006" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0006.png" group-title="Argentina", Net TV
 https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
@@ -127,7 +127,7 @@ https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
 http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090610&extension=m3u8
 
 #EXTINF:-1 tvg-id="ar0016" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0016.png" group-title="Argentina", A24
-http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090622&extension=m3u8
+https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true
 
 #EXTINF:-1 tvg-id="ar0012" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0012.png" group-title="Argentina", C5N
 http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090586&extension=m3u8
@@ -154,10 +154,10 @@ https://stream1.bitred.cl/ntn24/index.m3u8
 http://138.121.15.230:9002/CANAL-UNO/index.m3u8
 
 #EXTINF:-1 tvg-id="co0001" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0001.png" group-title="Colombia", Caracol
-http://138.121.15.230:9002/CARACOL/index.m3u8
+http://186.33.57.100:8000/play/a2nr/index.m3u8
 
 #EXTINF:-1 tvg-id="co0002" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0002.png" group-title="Colombia", Canal RCN
-http://138.121.15.230:9002/RCN/index.m3u8
+http://186.33.57.100:8000/play/a2ns/index.m3u8
 
 #EXTINF:-1 tvg-id="co0010" tvg-logo="https://i.imgur.com/KEHTmee.png" group-title="Colombia", City TV
 http://138.121.15.230:9002/CITY-TV/index.m3u8
@@ -229,7 +229,7 @@ http://186.33.57.100:8000/play/a19i/index.m3u8
 http://186.33.57.100:8000/play/a19l/index.m3u8
 
 #EXTINF:-1 tvg-id="ec0003" tvg-logo="https://i.imgur.com/F0QBKKN.png" group-title="Ecuador", TC Televisión
-http://205.235.6.29:8000/play/a0yg/index.m3u8
+http://186.33.57.100:8000/play/a2bn/index.m3u8
 
 #EXTINF:-1 tvg-id="ec0002" tvg-logo="https://i.imgur.com/aXftxd6.png" group-title="Ecuador", Teleamazonas
 http://157.100.248.242:8080/TeleamazonasHD/index.m3u8
@@ -613,7 +613,7 @@ https://streaming.onnethn.com/CNN_ESPANOL/playlist.m3u8
 https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
 
 #EXTINF:-1 tvg-id="co1001" tvg-logo="https://i.imgur.com/eRPVeOF.png" group-title="Internacional", Caracol Internacional
-http://168.196.127.137:6001/play/a09m/index.m3u8
+https://streaming.onnethn.com/CARACOL_INTERNACIONAL/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0221" tvg-logo="https://i.imgur.com/sFurJNb.png" group-title="Internacional", CGTN Español
 https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-rakuten/playlist.m3u8
