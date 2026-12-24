@@ -691,7 +691,7 @@ https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/master.m3u8
 https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8
 
 #EXTINF:-1 tvg-id="1813" tvg-logo="https://i.imgur.com/7u7TwKV.png" group-title="HBO (Pack)", HBO
-http://38.190.100.202:8000/play/a0bc/index.m3u8
+https://streaming.onnethn.com/HBO/playlist.m3u8
 
 #EXTINF:-1 tvg-id="1814" tvg-logo="https://i.imgur.com/w6kLONX.png" group-title="HBO (Pack)", HBO 2
 http://38.190.100.202:8000/play/a04d/index.m3u8
@@ -733,10 +733,10 @@ http://38.190.100.202:8000/play/a04r/index.m3u8
 http://168.196.127.137:6001/play/a03m/index.m3u8
 
 #EXTINF:-1 tvg-id="0618" tvg-logo="https://i.imgur.com/kbh0Tn9.png" group-title="Atresplayer (Pack)", A3Series
-http://168.196.127.137:6001/play/a03s/index.m3u8
+https://streaming.onnethn.com/A3_SERIES/playlist.m3u8
 
 #EXTINF:-1 tvg-id="1710" tvg-logo="https://i.imgur.com/axnmhbG.png" group-title="Atresplayer (Pack)", Hola TV
-http://168.196.127.137:6001/play/a03q/index.m3u8
+https://streaming.onnethn.com/HOLA_TV/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0636" tvg-logo="https://i.imgur.com/URuaRAx.png" group-title="RTVE Play+ (Pack)", TVE Internacional
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_dvr_1080.m3u8
