@@ -523,7 +523,7 @@ http://38.190.100.202:8000/play/a05w/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
 
 #EXTINF:-1 tvg-id="0707" tvg-logo="https://i.imgur.com/2Wv9SEz.png" group-title="Cultura", History 2
-http://tvdirect.lat:8080/live/JRRAFAEL/MAGUIEOP/400974.m3u8
+http://190.93.224.42/HISTORY-2/index.m3u8
 
 #EXTINF:-1 tvg-id="0605" tvg-logo="https://i.imgur.com/vOft2rw.png" group-title="Cultura", Love Nature
 https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
@@ -549,6 +549,9 @@ http://45.182.22.53:8000/play/a07r/index.m3u8
 #EXTINF:-1 tvg-id="0850" tvg-logo="https://i.imgur.com/oY3MMaI.png" group-title="Variados", Adult Swim
 https://cablered.iptvperu.tv:1936/cablered/adultswing_new/playlist.m3u8
 
+#EXTINF:-1 tvg-id="0225" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0225.png" group-title="Variados", Arirang
+https://cablered.iptvperu.tv:1936/cablered/Arirang_new/playlist.m3u8
+
 #EXTINF:-1 tvg-id="0812" tvg-logo="https://i.imgur.com/pjlewV7.png" group-title="Variados", Comedy Central
 https://streaming.onnethn.com/COMEDY_CENTRAL_HD/playlist.m3u8
 
@@ -564,11 +567,11 @@ https://cablered.iptvperu.tv:1936/cablered/foodnetwork_new/playlist.m3u8
 #EXTINF:-1 tvg-id="0609" tvg-logo="https://i.imgur.com/SqOjCic.png" group-title="Variados", Lifetime
 http://177.234.218.66:8084/play/a081/index.m3u8
 
-#EXTINF:-1 tvg-id="0615" tvg-logo="https://i.imgur.com/oMG3odj.png" group-title="Variados", Telemundo Internacional
-https://cablered.iptvperu.tv:1936/cablered/telemundo_new/playlist.m3u8
-
 #EXTINF:-1 tvg-id="0001" tvg-logo="https://i.imgur.com/JVbpSxr.png" group-title="Variados", Movistar Plus Perú
 http://38.52.200.209:8000/play/a0be/index.m3u8
+
+#EXTINF:-1 tvg-id="0615" tvg-logo="https://i.imgur.com/oMG3odj.png" group-title="Variados", Telemundo Internacional
+https://cablered.iptvperu.tv:1936/cablered/telemundo_new/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0204" tvg-logo="https://i.imgur.com/leLnSKw.png" group-title="Noticias", Telesur
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
@@ -611,6 +614,9 @@ https://cablered.iptvperu.tv:1936/cablered/bethel_new/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0629" tvg-logo="https://i.imgur.com/Vak8IPD.png" group-title="Religión", Canal Luz
 https://cablered.iptvperu.tv:1936/cablered/canalluz/playlist.m3u8
+
+#EXTINF:-1 tvg-id="0866" tvg-logo="https://espanol.daystar.com/hs-fs/hubfs/Logos/Daystar_Espanol_Logo_White-sm.png?width=300&height=116&name=Daystar_Espanol_Logo_White-sm.png" group-title="Religión", Daystar Español
+https://live-mcl.cdn01.net/smarttv/64wj6m6d8/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0623" tvg-logo="https://i.imgur.com/dj8dHz1.png" group-title="Religión", Enlace
 https://cablered.iptvperu.tv:1936/cablered/enlace_new/playlist.m3u8
@@ -688,10 +694,10 @@ https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8
 https://streaming.onnethn.com/HBO/playlist.m3u8
 
 #EXTINF:-1 tvg-id="1814" tvg-logo="https://i.imgur.com/w6kLONX.png" group-title="HBO (Pack)", HBO 2
-http://38.190.100.202:8000/play/a04d/index.m3u8
+http://190.93.224.42/HBO-2/index.m3u8
 
 #EXTINF:-1 tvg-id="0816" tvg-logo="https://i.imgur.com/VhxYQBI.png" group-title="HBO (Pack)", HBO Family
-http://38.190.100.202:8000/play/a0ba/index.m3u8
+http://190.93.224.42/HBO-FAMILY/index.m3u8
 
 #EXTINF:-1 tvg-id="0818" tvg-logo="https://i.imgur.com/qDcQFGf.png" group-title="HBO (Pack)", HBO Mundi
 http://38.190.100.202:8000/play/a07q/index.m3u8
@@ -700,13 +706,13 @@ http://38.190.100.202:8000/play/a07q/index.m3u8
 http://38.190.100.202:8000/play/a017/index.m3u8
 
 #EXTINF:-1 tvg-id="0817" tvg-logo="https://i.imgur.com/XphkcEm.png" group-title="HBO (Pack)", HBO Signature
-http://38.190.100.202:8000/play/a06r/index.m3u8
+http://190.93.224.42/HBO-SIGNATURE/index.m3u8
 
 #EXTINF:-1 tvg-id="0820" tvg-logo="https://i.imgur.com/Tp7Um8p.png" group-title="HBO (Pack)", HBO Xtreme
-http://38.190.100.202:8000/play/a01d/index.m3u8
+http://190.93.224.42/HBO-XTREME/index.m3u8
 
 #EXTINF:-1 tvg-id="0815" tvg-logo="https://i.imgur.com/TQjOeKO.png" group-title="HBO (Pack)", HBO+ Plus
-http://38.190.100.202:8000/play/a0bd/index.m3u8
+http://190.93.224.42/HBO-PLUS/index.m3u8
 
 #EXTINF:-1 tvg-id="0841" tvg-logo="https://i.imgur.com/6xhXrdF.png" group-title="Universal+ (Pack)", Universal Cinema
 http://38.190.100.202:8000/play/a04z/index.m3u8
