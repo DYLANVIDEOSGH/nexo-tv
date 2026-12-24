@@ -339,7 +339,7 @@ https://cablered.iptvperu.tv:1936/cablered/Liga1_new/playlist.m3u8
 #EXTINF:-1 tvg-id="0454" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0408.png" group-title="¡Fútbol!", L1 Max Perú
 http://186.33.57.100:8000/play/a2lc/index.m3u8
 
-#EXTINF:-1 tvg-id="0001" tvg-logo="https://i.imgur.com/nxpA3OX.png" group-title="¡Fútbol!", Movistar Deportes Perú
+#EXTINF:-1 tvg-id="0455" tvg-logo="https://i.imgur.com/nxpA3OX.png" group-title="¡Fútbol!", Movistar Deportes Perú
 http://186.33.57.100:8000/play/a2m7/index.m3u8
 
 #EXTINF:-1 tvg-id="0403" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0403.png" group-title="¡Fútbol!", TNT Sports Chile
@@ -406,7 +406,7 @@ http://45.182.22.53:8000/play/a0b1/index.m3u8
 https://cablered.iptvperu.tv:1936/cablered/dhe_new/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0622" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0622.png" group-title="Cine & Series", Europa Europa
-http://38.224.231.176:8000/play/a07f/index.m3u8
+https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="0851" tvg-logo="https://i.imgur.com/Q5AhJrY.png" group-title="Cine & Series", Film & Arts
 https://streaming.onnethn.com/FILM_ARTS/playlist.m3u8https://streaming.onnethn.com/FILM_ARTS/playlist.m3u8
@@ -690,7 +690,7 @@ https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="0986" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0986.png" group-title="ENT (Pack)", ENT Movies
 https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8
 
-#EXTINF:-1 tvg-id="1813" tvg-logo="https://i.imgur.com/7u7TwKV.png" group-title="HBO (Pack)", HBO
+#EXTINF:-1 tvg-id="2813" tvg-logo="https://i.imgur.com/7u7TwKV.png" group-title="HBO (Pack)", HBO
 https://streaming.onnethn.com/HBO/playlist.m3u8
 
 #EXTINF:-1 tvg-id="1814" tvg-logo="https://i.imgur.com/w6kLONX.png" group-title="HBO (Pack)", HBO 2
