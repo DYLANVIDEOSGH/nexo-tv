@@ -1,49 +1,49 @@
 #EXTM3U url-tvg="https://puticastillo.github.io/EPGCL/vilma/public/guia-de-programacion.xml.gz"
 
 #EXTINF:-1 tvg-id="pe0009" tvg-logo="https://i.imgur.com/XwmLmPH.png" group-title="Perú", Willax
-http://190.93.224.42/WILLAX/index.m3u8
+http://190.93.224.42/WILLAX/index.mpd
 
 #EXTINF:-1 tvg-id="pe0002" tvg-logo="https://i.imgur.com/RouRM0N.png" group-title="Perú", Latina
-http://190.93.224.42/LATINA/index.m3u8
+http://190.93.224.42/LATINA/index.mpd
 
 #EXTINF:-1 tvg-id="pe0010" tvg-logo="https://i.imgur.com/9XRMPS1.png" group-title="Perú", RPP
-http://190.93.224.42/RPP/index.m3u8
+http://190.93.224.42/RPP/index.mpd
 
 #EXTINF:-1 tvg-id="pe0001" tvg-logo="https://i.imgur.com/pYm7I65.png" group-title="Perú", América Televisión
-http://190.93.224.42/AMERICA-TV/index.m3u8
+ http://190.93.224.42/AMERICA-TV/index.mpd
 
 #EXTINF:-1 tvg-id="pe0004" tvg-logo="https://i.imgur.com/BmeHpWf.png" group-title="Perú", Panamericana
-http://190.93.224.42/PANAMERICANA/index.m3u8
+http://190.93.224.42/PANAMERICANA/index.mpd
 
 #EXTINF:-1 tvg-id="pe0007" tvg-logo="https://i.imgur.com/ZLPPVn9.png" group-title="Perú", Canal N
 http://190.108.91.206:9050/play/a0bd/index.m3u8
 
 #EXTINF:-1 tvg-id="pe0005" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0005.png" group-title="Perú", TV Perú
-http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8
+http://190.93.224.42/TV-PERU-NOTICIAS/index.mpd
 
 #EXTINF:-1 tvg-id="pe0008" tvg-logo="https://raw.githubusercontent.com/DYLANVIDEOS26/logos/refs/heads/main/directv/peru/sd/196.png" group-title="Perú", ATV+
-http://190.93.224.42/ATV-PLUS/index.m3u8
+http://190.93.224.42/ATV-PLUS/index.mpd
 
 #EXTINF:-1 tvg-id="pe0003" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0003.png" group-title="Perú", ATV
-http://190.93.224.42/ATV/index.m3u8
+http://190.93.224.42/ATV/index.mpd
 
 #EXTINF:-1 tvg-id="pe0014" tvg-logo="https://i.imgur.com/9iTOQ3Q.png" group-title="Perú", Exitosa
-http://190.93.224.42/EXITOSA/index.m3u8
+http://190.93.224.42/EXITOSA/index.mpd
 
 #EXTINF:-1 tvg-id="pe0021" tvg-logo="https://i.imgur.com/KZDAx7Z.png" group-title="Perú", Viva TV
 http://38.252.208.34:40000/play/a0ex/index.m3u8
 
 #EXTINF:-1 tvg-id="pe0020" tvg-logo="https://i.imgur.com/Pw9EiXe.png" group-title="Perú", La Tele
-http://190.93.224.42/LA-TELE/index.m3u8
+http://190.93.224.42/LA-TELE/index.mpd
 
 #EXTINF:-1 tvg-id="pe0006" tvg-logo="https://i.imgur.com/MJmGtGN.png" group-title="Perú", Global
-http://190.93.224.42/GLOBAL/index.m3u8
+http://190.93.224.42/GLOBAL/index.mpd
 
 #EXTINF:-1 tvg-id="pe0019" tvg-logo="https://i.imgur.com/Z5LEjHC.png" group-title="Perú", TV Perú Noticias
-http://190.93.224.42/TV-PERU/index.m3u8
+http://190.93.224.42/TV-PERU/index.mpd
 
 #EXTINF:-1 tvg-id="pe0022" tvg-logo="https://i.imgur.com/ndS5v9H.png" group-title="Perú", Canal IPe
-http://190.93.224.42/IPE/index.m3u8
+http://190.93.224.42/IPE/index.mpd
 
 #EXTINF:-1 tvg-id="pe0016" tvg-logo="https://i.imgur.com/XlJAom4.png" group-title="Perú", TV Libertad
 https://live-evg8.tv360.bitel.com.pe/bitel/tvlibertadSRT/playlist.m3u8
@@ -304,25 +304,25 @@ http://201.240.104.137:8000/play/dtvmas/index.m3u8
 https://stream1.sersat.com/hls/garagetv.m3u8
 
 #EXTINF:-1 tvg-id="2411" tvg-logo="https://i.imgur.com/QLrlCHi.png" group-title="¡Fútbol!", ESPN Sur
-https://cablered.iptvperu.tv:1936/cablered/espn_new/playlist.m3u8
+http://190.93.224.42/ESPN/index.mpd
 
 #EXTINF:-1 tvg-id="2412" tvg-logo="https://i.imgur.com/sH9dKbE.png" group-title="¡Fútbol!", ESPN 2 Sur
-https://cablered.iptvperu.tv:1936/cablered/espn2_new/playlist.m3u8
+http://190.93.224.42/ESPN-2/index.mpd
 
 #EXTINF:-1 tvg-id="0413" tvg-logo="https://i.imgur.com/g3lIRHC.png" group-title="¡Fútbol!", ESPN 3
-https://cablered.iptvperu.tv:1936/cablered/espn3_new/playlist.m3u8
+http://190.93.224.42/ESPN-3/index.mpd
 
 #EXTINF:-1 tvg-id="0414" tvg-logo="https://i.imgur.com/0Vlzzvl.png" group-title="¡Fútbol!", ESPN 4
-https://cablered.iptvperu.tv:1936/cablered/espn4_new/playlist.m3u8
+http://190.93.224.42/ESPN-4/index.mpd
 
 #EXTINF:-1 tvg-id="3415" tvg-logo="https://i.imgur.com/z6IFmFB.png" group-title="¡Fútbol!", ESPN 5
-https://cablered.iptvperu.tv:1936/cablered/espn5_new/playlist.m3u8
+http://190.93.224.42/ESPN-5/index.mpd
 
 #EXTINF:-1 tvg-id="0416" tvg-logo="https://i.imgur.com/1W6bl8N.png" group-title="¡Fútbol!", ESPN 6
-https://cablered.iptvperu.tv:1936/cablered/espn6_new/playlist.m3u8
+http://190.93.224.42/ESPN-6/index.mpd
 
 #EXTINF:-1 tvg-id="0417" tvg-logo="https://i.imgur.com/yml1rj6.png" group-title="¡Fútbol!", ESPN 7
-https://cablered.iptvperu.tv:1936/cablered/espn7_new/playlist.m3u8
+http://190.93.224.42/ESPN-7/index.mpd
 
 #EXTINF:-1 tvg-id="1418" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0418.png" group-title="¡Fútbol!", ESPN Premium Argentina
 http://45.188.229.33:8000/play/a1di/index.m3u8
@@ -388,7 +388,7 @@ https://streaming.onnethn.com/AMC/playlist.m3u8
 https://cablered.iptvperu.tv:1936/cablered/amc_series.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="1847" tvg-logo="https://i.imgur.com/SEAq1Zo.png" group-title="Cine & Series", AXN
-https://streaming.onnethn.com/AXN_HD/playlist.m3u8
+http://190.93.224.42/AXN/index.mpd
 
 #EXTINF:-1 tvg-id="0828" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0828.png" group-title="Cine & Series", Cine Latino
 https://streaming.onnethn.com/CINE_LATINO/playlist.m3u8
@@ -412,16 +412,16 @@ http://38.224.231.176:8000/play/a07f/index.m3u8
  https://streaming.onnethn.com/FILM_ARTS/playlist.m3u8https://streaming.onnethn.com/FILM_ARTS/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0811" tvg-logo="https://i.imgur.com/BBneTyq.png" group-title="Cine & Series", FX
-https://cablered.iptvperu.tv:1936/cablered/fx_new/playlist.m3u8
+http://190.93.224.42/FX/index.mpd
 
 #EXTINF:-1 tvg-id="0806" tvg-logo="https://i.imgur.com/AJyvFDv.png" group-title="Cine & Series", Sony Channel
-https://streaming.onnethn.com/SONY_HD/playlist.m3u8
+http://190.93.224.42/SONY-CHANNEL/index.mpd
 
 #EXTINF:-1 tvg-id="0810" tvg-logo="https://i.imgur.com/9atrqOq.png" group-title="Cine & Series", Sony Movies
 http://177.234.218.66:8084/play/a07l/index.m3u8
 
 #EXTINF:-1 tvg-id="0829" tvg-logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/518.png" group-title="Cine & Series", Space
-https://streaming.onnethn.com/SPACE_HD/playlist.m3u8
+http://190.93.224.42/SPACE/index.mpd
 
 #EXTINF:-1 tvg-id="3801" tvg-logo="https://i.imgur.com/9XM4AEC.png" group-title="Cine & Series", Star Channel
 https://streaming.onnethn.com/STAR_CHANNEL/playlist.m3u8
@@ -433,10 +433,10 @@ https://streaming.onnethn.com/STUDIO_UNIVERSAL_HD/playlist.m3u8
 https://streaming.onnethn.com/TCM_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0805" tvg-logo="https://i.imgur.com/n0jeyY2.png" group-title="Cine & Series", TNT
-https://cablered.iptvperu.tv:1936/cablered/tnt_new/playlist.m3u8
+http://190.93.224.42/TNT/index.mpd
 
 #EXTINF:-1 tvg-id="0833" tvg-logo="https://i.imgur.com/Q0Bm7js.png" group-title="Cine & Series", TNT Series
-https://streaming.onnethn.com/TNT_SERIES/playlist.m3u8
+http://190.93.224.42/TNT-SERIES/index.mpd
 
 #EXTINF:-1 tvg-id="2804" tvg-logo="https://i.imgur.com/qLTp2jn.png" group-title="Cine & Series", Universal TV
 https://cablered.iptvperu.tv:1936/cablered/universalchannel_new/playlist.m3u8
@@ -454,7 +454,7 @@ https://cablered.iptvperu.tv:1936/cablered/Cartoonito/playlist.m3u8
 https://cablered.iptvperu.tv:1936/cablered/cartoonnetwork_new/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0323" tvg-logo="https://i.imgur.com/aQoAV77.png" group-title="Kids", Discovery Kids
-https://cablered.iptvperu.tv:1936/cablered/discoverykids_new/playlist.m3u8
+http://190.93.224.42/DISCOVERY-KIDS/index.mpd
 
 #EXTINF:-1 tvg-id="0316" tvg-logo="https://i.imgur.com/vsR8kLn.png" group-title="Kids", Baby TV
 https://streaming.onnethn.com/BABY_TV/playlist.m3u8
@@ -463,7 +463,7 @@ https://streaming.onnethn.com/BABY_TV/playlist.m3u8
 https://cablered.iptvperu.tv:1936/cablered/disneychannel_new/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0311" tvg-logo="https://foros.forounivers.com/uploads/monthly_2024_08/small.disneyjr.png.bbcff297cf62aca4b39b523aa15a355e.png" group-title="Kids", Disney Jr.
-https://cablered.iptvperu.tv:1936/cablered/disneyjunior_new/playlist.m3u8
+http://190.93.224.42/DISNEY-JR/index.mpd
 
 #EXTINF:-1 tvg-id="0303" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0303.png" group-title="Kids", Nickelodeon
 http://190.93.224.42/NICK/index.m3u8
@@ -490,7 +490,7 @@ https://cablered.iptvperu.tv:1936/cablered/kanald_new/playlist.m3u8
 https://streaming.onnethn.com/PASIONES/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0835" tvg-logo="https://i.imgur.com/jbWJHKU.png" group-title="Novelas", TNT Novelas
-https://cablered.iptvperu.tv:1936/cablered/tntnovelas_new/playlist.m3u8
+http://190.93.224.42/TNT-NOVELAS/index.mpd
 
 #EXTINF:-1 tvg-id="0631" tvg-logo="https://i.imgur.com/SMQtn2p.png" group-title="Novelas", Corazón
 http://190.108.90.142:8000/play/a03f/index.m3u8
@@ -520,16 +520,16 @@ https://streaming.onnethn.com/DISCOVERY_TURBO/playlist.m3u8
 http://38.190.100.202:8000/play/a05w/index.m3u8
 
 #EXTINF:-1 tvg-id="2706" tvg-logo="https://i.imgur.com/sC2tH5r.png" group-title="Cultura", History Channel
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
+http://190.93.224.42/HISTORY/index.mpd
 
 #EXTINF:-1 tvg-id="0707" tvg-logo="https://i.imgur.com/2Wv9SEz.png" group-title="Cultura", History 2
-http://190.93.224.42/HISTORY-2/index.m3u8
+http://190.93.224.42/HISTORY-2/index.mpd
 
 #EXTINF:-1 tvg-id="0605" tvg-logo="https://i.imgur.com/vOft2rw.png" group-title="Cultura", Love Nature
 https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
 
 #EXTINF:-1 tvg-id="0702" tvg-logo="https://i.imgur.com/kjkBhvk.png" group-title="Cultura", National Geographic
-https://cablered.iptvperu.tv:1936/cablered/natgeo_new/playlist.m3u8
+http://190.93.224.42/NAT-GEO/index.mpd
 
 #EXTINF:-1 tvg-id="0614" tvg-logo="https://i.imgur.com/4G2mhlo.png" group-title="Cultura", Sun Channel
 http://187.102.210.46/sunchannel/index.m3u8
@@ -694,10 +694,10 @@ https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8
 https://streaming.onnethn.com/HBO/playlist.m3u8
 
 #EXTINF:-1 tvg-id="1814" tvg-logo="https://i.imgur.com/w6kLONX.png" group-title="HBO (Pack)", HBO 2
-http://190.93.224.42/HBO-2/index.m3u8
+http://190.93.224.42/HBO-2/index.mpd
 
 #EXTINF:-1 tvg-id="0816" tvg-logo="https://i.imgur.com/VhxYQBI.png" group-title="HBO (Pack)", HBO Family
-http://190.93.224.42/HBO-FAMILY/index.m3u8
+http://190.93.224.42/HBO-FAMILY/index.mpd
 
 #EXTINF:-1 tvg-id="0818" tvg-logo="https://i.imgur.com/qDcQFGf.png" group-title="HBO (Pack)", HBO Mundi
 http://38.190.100.202:8000/play/a07q/index.m3u8
@@ -706,13 +706,13 @@ http://38.190.100.202:8000/play/a07q/index.m3u8
 http://38.190.100.202:8000/play/a017/index.m3u8
 
 #EXTINF:-1 tvg-id="0817" tvg-logo="https://i.imgur.com/XphkcEm.png" group-title="HBO (Pack)", HBO Signature
-http://190.93.224.42/HBO-SIGNATURE/index.m3u8
+http://190.93.224.42/HBO-SIGNATURE/index.mpd
 
 #EXTINF:-1 tvg-id="0820" tvg-logo="https://i.imgur.com/Tp7Um8p.png" group-title="HBO (Pack)", HBO Xtreme
 http://190.93.224.42/HBO-XTREME/index.m3u8
 
 #EXTINF:-1 tvg-id="0815" tvg-logo="https://i.imgur.com/TQjOeKO.png" group-title="HBO (Pack)", HBO+ Plus
-http://190.93.224.42/HBO-PLUS/index.m3u8
+http://190.93.224.42/HBO-PLUS/index.mpd
 
 #EXTINF:-1 tvg-id="0841" tvg-logo="https://i.imgur.com/6xhXrdF.png" group-title="Universal+ (Pack)", Universal Cinema
 http://38.190.100.202:8000/play/a04z/index.m3u8
