@@ -636,18 +636,6 @@ http://45.182.22.53:8000/play/a0c5/index.m3u8
 #EXTINF:-1 tvg-id="0538" tvg-logo="https://i.imgur.com/AZg5OK8.png" group-title="Música", Sin Limites
 http://45.171.64.30:6060/play/a010/index.m3u8
 
-#EXTINF:-1 tvg-id="0104" tvg-logo="https://i.imgur.com/30Ht3J8.png" group-title="Solo MPD", TVN
-https://iptv.bitred.cl/tvn/index.mpd
-
-#EXTINF:-1 tvg-id="pe0014" tvg-logo="https://i.imgur.com/30Ht3J8.png" group-title="Solo MPD", Exitosa
-https://luna-4-video.mediaserver.digital/exitosatv_233b-4b49-a726-5a451262/index.mpd
-
-#EXTINF:-1 tvg-id="pe0001" tvg-logo="https://i.imgur.com/30Ht3J8.png" group-title="Solo MPD", América Televisión
-http://190.93.224.42/AMERICA-TV/index.mpd
-
-#EXTINF:-1 tvg-id="0806" tvg-logo="https://i.imgur.com/30Ht3J8.png" group-title="Solo MPD", Sony Channel
-https://streaming.onnethn.com/SONY_HD/playlist.mpd
-
 #EXTINF:-1 tvg-id="0516" tvg-logo="https://i.imgur.com/d8ZTUSI.png" group-title="ViX Premium (Pack)", Bandamax
 https://cablered.iptvperu.tv:1936/cablered/bandamax_new/playlist.m3u8
 
