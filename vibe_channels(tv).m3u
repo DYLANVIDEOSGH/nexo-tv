@@ -306,7 +306,7 @@ https://stream1.sersat.com/hls/garagetv.m3u8
 #EXTINF:-1 tvg-id="2411" tvg-logo="https://i.imgur.com/QLrlCHi.png" group-title="¡Fútbol!", ESPN Sur
 https://cablered.iptvperu.tv:1936/cablered/espn_new/playlist.m3u8
 
-#EXTINF:-1 tvg-id="2412" tvg-logo="https://i.imgur.com/sH9dKbE.png" group-title="¡Fútbol!", ESPN 2 Sur
+#EXTINF:-1 tvg-id="6412" tvg-logo="https://i.imgur.com/sH9dKbE.png" group-title="¡Fútbol!", ESPN 2 Sur
 https://cablered.iptvperu.tv:1936/cablered/espn2_new/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0413" tvg-logo="https://i.imgur.com/g3lIRHC.png" group-title="¡Fútbol!", ESPN 3
@@ -605,6 +605,9 @@ https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-r
 
 #EXTINF:-1 tvg-id="0205" tvg-logo="https://i.imgur.com/5D5vXBJ.png" group-title="Internacional", DW en Español
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
+
+#EXTINF:-1 tvg-id="0220" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0220.png" group-title="Internacional", Rai Italia
+https://d3k8wzt41aflvx.cloudfront.net/RAISA/Live.m3u8
 
 #EXTINF:-1 tvg-id="0116" tvg-logo="https://i.imgur.com/mOXgvgQ.png" group-title="Internacional", TV Chile
 https://streaming.onnethn.com/TV_CHILE/playlist.m3u8
