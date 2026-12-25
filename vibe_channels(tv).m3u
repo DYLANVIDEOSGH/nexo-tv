@@ -409,7 +409,7 @@ https://cablered.iptvperu.tv:1936/cablered/dhe_new/playlist.m3u8
 https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="0851" tvg-logo="https://i.imgur.com/Q5AhJrY.png" group-title="Cine & Series", Film & Arts
-https://streaming.onnethn.com/FILM_ARTS/playlist.m3u8https://streaming.onnethn.com/FILM_ARTS/playlist.m3u8
+http://200.115.120.1:8000/play/ca131/index.m3u8
 
 #EXTINF:-1 tvg-id="0811" tvg-logo="https://i.imgur.com/BBneTyq.png" group-title="Cine & Series", FX
 https://cablered.iptvperu.tv:1936/cablered/fx_new/playlist.m3u8
@@ -580,7 +580,7 @@ https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
 http://138.121.15.230:9002/FOX-NEWS/index.m3u8
 
 #EXTINF:-1 tvg-id="0206" tvg-logo="https://i.imgur.com/vqflNtQ.png" group-title="Noticias", France 24 en Español
-https://live-evg8.tv360.bitel.com.pe/bitel/france24SRT/playlist.m3u8
+https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8
 
 #EXTINF:-1 tvg-id="0209" tvg-logo="https://i.imgur.com/pCSZjza.png" group-title="Noticias", RT en Español
 https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8
@@ -638,18 +638,6 @@ http://45.182.22.53:8000/play/a0c5/index.m3u8
 
 #EXTINF:-1 tvg-id="0538" tvg-logo="https://i.imgur.com/AZg5OK8.png" group-title="Música", Sin Limites
 http://45.171.64.30:6060/play/a010/index.m3u8
-
-#EXTINF:-1 tvg-id="pe0004" tvg-logo="noimage.png" group-title="Prueba", Panamericana
-https://pelivechannelsdash-7.clarovideo.com/bpk-tv/PANAMERICANAHD/dash_fk/index.mpd
-
-#EXTINF:-1 tvg-id="pe0001" tvg-logo="noimage.png" group-title="Prueba", América Televisión
-https://pelivechannelsdash-1.clarovideo.com/bpk-tv/AMERICAHD/dash_fk/index.mpd
-
-#EXTINF:-1 tvg-id="pe0019" tvg-logo="noimage.png" group-title="Prueba", TV Perú Noticias
-https://pelivechannelsdash-7.clarovideo.com/bpk-tv/TVPERU73HD/dash_fk/index.mpd
-
-#EXTINF:-1 tvg-id="pe0009" tvg-logo="noimage.png" group-title="Prueba", Willax
-https://pelivechannelsdash-1.clarovideo.com/bpk-tv/WILLAXHD/dash_fk/index.mpd
 
 #EXTINF:-1 tvg-id="0516" tvg-logo="https://i.imgur.com/d8ZTUSI.png" group-title="ViX Premium (Pack)", Bandamax
 https://cablered.iptvperu.tv:1936/cablered/bandamax_new/playlist.m3u8
