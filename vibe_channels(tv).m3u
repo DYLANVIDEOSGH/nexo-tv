@@ -565,7 +565,7 @@ https://cablered.iptvperu.tv:1936/cablered/elgourmet.stream/playlist.m3u8
 https://cablered.iptvperu.tv:1936/cablered/foodnetwork_new/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0609" tvg-logo="https://i.imgur.com/SqOjCic.png" group-title="Variados", Lifetime
-http://177.234.218.66:8084/play/a081/index.m3u8
+https://streaming.onnethn.com/LIFETIME/index.m3u8
 
 #EXTINF:-1 tvg-id="0001" tvg-logo="https://i.imgur.com/JVbpSxr.png" group-title="Variados", Movistar Plus Perú
 http://38.52.200.209:8000/play/a0be/index.m3u8
@@ -585,8 +585,8 @@ https://live-evg8.tv360.bitel.com.pe/bitel/france24SRT/playlist.m3u8
 #EXTINF:-1 tvg-id="0209" tvg-logo="https://i.imgur.com/pCSZjza.png" group-title="Noticias", RT en Español
 https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8
 
-#EXTINF:-1 tvg-id="0202" tvg-logo="https://i.imgur.com/4Nr1qlr.png" group-title="Noticias", CNN Chile
-http://190.119.112.28:8000/play/a08x/index.m3u8
+#EXTINF:-1 tvg-id="0202" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0202.png" group-title="Noticias", CNN Chile
+https://iptv.bitred.cl/cnn_chile/index.m3u8
 
 #EXTINF:-1 tvg-id="0215" tvg-logo="https://i.imgur.com/W0ejlM3.png" group-title="Noticias", CNN International
 https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
@@ -638,6 +638,18 @@ http://45.182.22.53:8000/play/a0c5/index.m3u8
 
 #EXTINF:-1 tvg-id="0538" tvg-logo="https://i.imgur.com/AZg5OK8.png" group-title="Música", Sin Limites
 http://45.171.64.30:6060/play/a010/index.m3u8
+
+#EXTINF:-1 tvg-id="pe0004" tvg-logo="noimage.png" group-title="Prueba", Panamericana
+https://pelivechannelsdash-7.clarovideo.com/bpk-tv/PANAMERICANAHD/dash_fk/index.mpd
+
+#EXTINF:-1 tvg-id="pe0001" tvg-logo="noimage.png" group-title="Prueba", América Televisión
+https://pelivechannelsdash-1.clarovideo.com/bpk-tv/AMERICAHD/dash_fk/index.mpd
+
+#EXTINF:-1 tvg-id="pe0019" tvg-logo="noimage.png" group-title="Prueba", TV Perú Noticias
+https://pelivechannelsdash-7.clarovideo.com/bpk-tv/TVPERU73HD/dash_fk/index.mpd
+
+#EXTINF:-1 tvg-id="pe0009" tvg-logo="noimage.png" group-title="Prueba", Willax
+https://pelivechannelsdash-1.clarovideo.com/bpk-tv/WILLAXHD/dash_fk/index.mpd
 
 #EXTINF:-1 tvg-id="0516" tvg-logo="https://i.imgur.com/d8ZTUSI.png" group-title="ViX Premium (Pack)", Bandamax
 https://cablered.iptvperu.tv:1936/cablered/bandamax_new/playlist.m3u8
