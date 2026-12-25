@@ -148,7 +148,7 @@ http://186.33.57.100:8000/play/a27o/index.m3u8
 https://stream1.bitred.cl/ntn24/index.m3u8
 
 #EXTINF:-1 tvg-id="co0001" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0001.png" group-title="Colombia", Caracol
-http://190.60.45.197:2222/play/a03e/index.m3u8
+http://200.50.155.180:8010/play/CARACOLHD/index.m3u8
 
 #EXTINF:-1 tvg-id="co0002" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0002.png" group-title="Colombia", Canal RCN
 http://190.60.45.197:2222/play/a03f/index.m3u8
@@ -658,10 +658,10 @@ https://cablered.iptvperu.tv:1936/cablered/goldenedge_new/playlist.m3u8
 http://190.93.224.42/CANAL-LAS-ESTRELLAS/index.m3u8
 
 #EXTINF:-1 tvg-id="0507" tvg-logo="https://i.imgur.com/FpyseUz.png" group-title="ViX Premium (Pack)", Telehit
-http://177.234.218.66:8084/play/a07s/index.m3u8
+http://200.50.155.180:8010/play/TELEHIT/index.m3u8
 
 #EXTINF:-1 tvg-id="0508" tvg-logo="https://i.imgur.com/4r6GG0s.png" group-title="ViX Premium (Pack)", Telehit Música
-http://177.234.218.66:8084/play/a071/index.m3u8
+http://200.50.155.180:8010/play/TELEHITMUSIC/index.m3u8
 
 #EXTINF:-1 tvg-id="0611" tvg-logo="https://i.imgur.com/caDwoaV.png" group-title="ViX Premium (Pack)", TL Novelas
 https://cablered.iptvperu.tv:1936/cablered/tlnovelas_new/playlist.m3u8
