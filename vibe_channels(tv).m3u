@@ -147,14 +147,11 @@ http://186.33.57.100:8000/play/a27o/index.m3u8
 #EXTINF:-1 tvg-id="0212" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0212.png" group-title="Colombia", NTN24
 https://stream1.bitred.cl/ntn24/index.m3u8
 
-#EXTINF:-1 tvg-id="co0003" tvg-logo="https://i.imgur.com/PAYs33u.png" group-title="Colombia", Canal 1
-http://179.1.202.34:45000/play/a0ky/index.m3u8
-
 #EXTINF:-1 tvg-id="co0001" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0001.png" group-title="Colombia", Caracol
-http://179.1.202.34:45000/play/a0kv/index.m3u8
+http://200.115.96.61:9090/play/a0jk/index.m3u8
 
 #EXTINF:-1 tvg-id="co0002" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0002.png" group-title="Colombia", Canal RCN
-http://179.1.202.34:45000/play/a0kw/index.m3u8
+http://200.115.96.61:9090/play/a0ma/index.m3u8
 
 #EXTINF:-1 tvg-id="co0010" tvg-logo="https://i.imgur.com/KEHTmee.png" group-title="Colombia", City TV
 http://38.134.250.110:8000/play/a00z/index.m3u8
@@ -162,14 +159,17 @@ http://38.134.250.110:8000/play/a00z/index.m3u8
 #EXTINF:-1 tvg-id="co0004" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0004.png" group-title="Colombia", Señal Colombia
 https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="co0006" tvg-logo="https://i.imgur.com/BaVUca9.png" group-title="Colombia", Teleantioquia
-http://38.134.250.110:8000/play/a012/index.m3u8
-
-#EXTINF:-1 tvg-id="co0015" tvg-logo="https://i.imgur.com/FiH4Bwk.png" group-title="Colombia", Telecaribe
-http://38.134.250.110:8000/play/a013/index.m3u8
-
 #EXTINF:-1 tvg-id="co0007" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0007.png" group-title="Colombia", Telepacifico
 https://live-edge-par-1.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC021/live-telepacifico/index.m3u8
+
+#EXTINF:-1 tvg-id="co0006" tvg-logo="https://i.imgur.com/BaVUca9.png" group-title="Colombia", Teleantioquia (GEO/VPN)
+https://liveingesta118.cdnmedia.tv/teleantioquialive/smil:dvrlive.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="co0015" tvg-logo="https://i.imgur.com/FiH4Bwk.png" group-title="Colombia", Telecaribe (GEO/VPN)
+https://liveingesta118.cdnmedia.tv/telecaribetvlive/smil:rtmp01.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="co0003" tvg-logo="https://i.imgur.com/PAYs33u.png" group-title="Colombia", Canal 1 (GEO/VPN)
+https://mdstrm.com/live-stream-playlist/5a5e1c2568b1910913db5fe2.m3u8
 
 #EXTINF:-1 tvg-id="mx0002" tvg-logo="https://i.imgur.com/lKIehwC.png" group-title="México", Azteca UNO
 http://201.174.175.3:8000/play/a0k4/index.m3u8
@@ -387,8 +387,8 @@ https://streaming.onnethn.com/AMC/playlist.m3u8
 #EXTINF:-1 tvg-id="0619" tvg-logo="https://i.imgur.com/KNH86Pb.png" group-title="Cine & Series", AMC Series
 https://cablered.iptvperu.tv:1936/cablered/amc_series.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="1847" tvg-logo="https://i.imgur.com/SEAq1Zo.png" group-title="Cine & Series", AXN
-https://streaming.onnethn.com/AXN_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="3847" tvg-logo="https://i.imgur.com/SEAq1Zo.png" group-title="Cine & Series", AXN
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8
 
 #EXTINF:-1 tvg-id="0828" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0828.png" group-title="Cine & Series", Cine Latino
 https://streaming.onnethn.com/CINE_LATINO/playlist.m3u8
@@ -424,7 +424,7 @@ http://177.234.218.66:8084/play/a07l/index.m3u8
 https://streaming.onnethn.com/SPACE_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="3801" tvg-logo="https://i.imgur.com/9XM4AEC.png" group-title="Cine & Series", Star Channel
-https://streaming.onnethn.com/STAR_CHANNEL/playlist.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
 
 #EXTINF:-1 tvg-id="1834" tvg-logo="https://i.imgur.com/Cb2W5QY.png" group-title="Cine & Series", Studio Universal
 https://streaming.onnethn.com/STUDIO_UNIVERSAL_HD/playlist.m3u8
@@ -439,13 +439,13 @@ https://cablered.iptvperu.tv:1936/cablered/tnt_new/playlist.m3u8
 https://streaming.onnethn.com/TNT_SERIES/playlist.m3u8
 
 #EXTINF:-1 tvg-id="2804" tvg-logo="https://i.imgur.com/qLTp2jn.png" group-title="Cine & Series", Universal TV
-https://cablered.iptvperu.tv:1936/cablered/universalchannel_new/playlist.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/61.m3u8
 
 #EXTINF:-1 tvg-id="0809" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0809.png" group-title="Cine & Series", USA Network
 https://cablered.iptvperu.tv:1936/cablered/usa.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0832" tvg-logo="https://i.imgur.com/3oXslzy.png" group-title="Cine & Series", Warner Channel
-http://38.134.250.110:8000/play/a029/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
 
 #EXTINF:-1 tvg-id="0324" tvg-logo="https://i.imgur.com/4rAj1Wj.png" group-title="Kids", Cartoonito
 https://cablered.iptvperu.tv:1936/cablered/Cartoonito/playlist.m3u8
@@ -508,7 +508,7 @@ https://streaming.onnethn.com/ID/playlist.m3u8
 https://cablered.iptvperu.tv:1936/cablered/discoveryscience_new/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0704" tvg-logo="https://i.imgur.com/4GLSKZO.png" group-title="Cultura", Discovery Theater
-http://45.186.254.75:8000/play/a0fp/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/21.m3u8
 
 #EXTINF:-1 tvg-id="1708" tvg-logo="https://i.imgur.com/gG9msEM.png" group-title="Cultura", Discovery TLC
 https://streaming.onnethn.com/TLC/playlist.m3u8
@@ -694,40 +694,40 @@ https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8
 https://streaming.onnethn.com/HBO/playlist.m3u8
 
 #EXTINF:-1 tvg-id="1814" tvg-logo="https://i.imgur.com/w6kLONX.png" group-title="HBO (Pack)", HBO 2
-http://190.93.224.42/HBO-2/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/30.m3u8
 
 #EXTINF:-1 tvg-id="0816" tvg-logo="https://i.imgur.com/VhxYQBI.png" group-title="HBO (Pack)", HBO Family
-http://190.93.224.42/HBO-FAMILY/index.m3u8
+https://streaming.onnethn.com/HBO_FAMILY_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0818" tvg-logo="https://i.imgur.com/qDcQFGf.png" group-title="HBO (Pack)", HBO Mundi
-http://38.190.100.202:8000/play/a07q/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/33.m3u8
 
 #EXTINF:-1 tvg-id="0819" tvg-logo="https://i.imgur.com/tzQ1bln.png" group-title="HBO (Pack)", HBO Pop
 http://38.190.100.202:8000/play/a017/index.m3u8
 
 #EXTINF:-1 tvg-id="0817" tvg-logo="https://i.imgur.com/XphkcEm.png" group-title="HBO (Pack)", HBO Signature
-http://190.93.224.42/HBO-SIGNATURE/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/34.m3u8
 
 #EXTINF:-1 tvg-id="0820" tvg-logo="https://i.imgur.com/Tp7Um8p.png" group-title="HBO (Pack)", HBO Xtreme
-http://190.93.224.42/HBO-XTREME/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/35.m3u8
 
 #EXTINF:-1 tvg-id="0815" tvg-logo="https://i.imgur.com/TQjOeKO.png" group-title="HBO (Pack)", HBO+ Plus
-http://190.93.224.42/HBO-PLUS/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/36.m3u8
 
 #EXTINF:-1 tvg-id="0841" tvg-logo="https://i.imgur.com/6xhXrdF.png" group-title="Universal+ (Pack)", Universal Cinema
-http://38.190.100.202:8000/play/a04z/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/61.m3u8
 
 #EXTINF:-1 tvg-id="0845" tvg-logo="https://i.imgur.com/8JlhIEs.png" group-title="Universal+ (Pack)", Universal Comedy
-http://38.190.100.202:8000/play/a04s/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/62.m3u8
 
 #EXTINF:-1 tvg-id="0842" tvg-logo="https://i.imgur.com/XEk5oMR.png" group-title="Universal+ (Pack)", Universal Crime
-http://38.190.100.202:8000/play/a05s/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/63.m3u8
 
 #EXTINF:-1 tvg-id="0844" tvg-logo="https://i.imgur.com/6H9Rwir.png" group-title="Universal+ (Pack)", Universal Premiere
-http://38.190.100.202:8000/play/a04p/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/64.m3u8
 
 #EXTINF:-1 tvg-id="0843" tvg-logo="https://i.imgur.com/0iFaYx9.png" group-title="Universal+ (Pack)", Universal Reality
-http://38.190.100.202:8000/play/a04r/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/65.m3u8
 
 #EXTINF:-1 tvg-id="0856" tvg-logo="https://i.imgur.com/iQ5gVNx.png" group-title="Atresplayer (Pack)", Antena 3 Internacional
 http://168.196.127.137:6001/play/a03m/index.m3u8
