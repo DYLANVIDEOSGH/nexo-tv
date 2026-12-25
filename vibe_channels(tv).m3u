@@ -16,7 +16,7 @@ http://190.93.224.42/AMERICA-TV/index.m3u8
 http://190.93.224.42/PANAMERICANA/index.m3u8
 
 #EXTINF:-1 tvg-id="pe0007" tvg-logo="https://i.imgur.com/ZLPPVn9.png" group-title="Perú", Canal N
-http://190.108.91.206:9050/play/a0bd/index.m3u8
+http://45.186.254.75:8000/play/a09i/index.m3u8
 
 #EXTINF:-1 tvg-id="pe0005" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0005.png" group-title="Perú", TV Perú
 http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8
@@ -292,7 +292,7 @@ http://45.182.22.53:8000/play/a09n/index.m3u8
 http://181.79.87.132:8000/play/a0dr/index.m3u8
 
 #EXTINF:-1 tvg-id="0431" tvg-logo="https://i.imgur.com/Yc9SKZL.png" group-title="¡Fútbol!", DSports Latinoamérica
-http://190.117.20.37:8000/play/a08d/index.m3u8
+http://45.186.254.75:8000/play/a0en/index.m3u8
 
 #EXTINF:-1 tvg-id="0432" tvg-logo="https://i.imgur.com/1bD3N9i.png" group-title="¡Fútbol!", DSports 2 Latinoamérica
 http://201.240.104.137:8000/play/dtv2/index.m3u8
@@ -340,7 +340,7 @@ https://cablered.iptvperu.tv:1936/cablered/Liga1_new/playlist.m3u8
 http://186.33.57.100:8000/play/a2lc/index.m3u8
 
 #EXTINF:-1 tvg-id="0455" tvg-logo="https://i.imgur.com/nxpA3OX.png" group-title="¡Fútbol!", Movistar Deportes Perú
-http://186.33.57.100:8000/play/a2m7/index.m3u8
+http://45.186.254.75:8000/play/a0es/index.m3u8
 
 #EXTINF:-1 tvg-id="0403" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0403.png" group-title="¡Fútbol!", TNT Sports Chile
 http://38.252.208.34:40000/play/a0se/index.m3u8
