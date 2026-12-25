@@ -4,10 +4,10 @@
 http://190.93.224.42/WILLAX/index.m3u8
 
 #EXTINF:-1 tvg-id="pe0002" tvg-logo="https://i.imgur.com/RouRM0N.png" group-title="Perú", Latina
-http://190.93.224.42/LATINA/index.m3u8
+https://cablered.iptvperu.tv:1936/cablered/latina_new/playlist.m3u8
 
 #EXTINF:-1 tvg-id="pe0010" tvg-logo="https://i.imgur.com/9XRMPS1.png" group-title="Perú", RPP
-http://190.93.224.42/RPP/index.m3u8
+https://cablered.iptvperu.tv:1936/cablered/rpp_new/playlist.m3u8
 
 #EXTINF:-1 tvg-id="pe0001" tvg-logo="https://i.imgur.com/pYm7I65.png" group-title="Perú", América Televisión
 http://190.93.224.42/AMERICA-TV/index.m3u8
@@ -19,25 +19,25 @@ http://190.93.224.42/PANAMERICANA/index.m3u8
 http://45.186.254.75:8000/play/a09i/index.m3u8
 
 #EXTINF:-1 tvg-id="pe0005" tvg-logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/1795.png" group-title="Perú", TV Perú
-http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8
+https://cablered.iptvperu.tv:1936/cablered/tvperu_new/playlist.m3u8
 
 #EXTINF:-1 tvg-id="pe0008" tvg-logo="https://raw.githubusercontent.com/DYLANVIDEOS26/logos/refs/heads/main/directv/peru/sd/196.png" group-title="Perú", ATV+
-http://190.93.224.42/ATV-PLUS/index.m3u8
+https://cablered.iptvperu.tv:1936/cablered/atvplus.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="pe0003" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0003.png" group-title="Perú", ATV
-http://190.93.224.42/ATV/index.m3u8
+https://cablered.iptvperu.tv:1936/cablered/atv.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="pe0014" tvg-logo="https://i.imgur.com/9iTOQ3Q.png" group-title="Perú", Exitosa
-http://190.93.224.42/EXITOSA/index.m3u8
+https://cablered.iptvperu.tv:1936/cablered/Exitosa_new/playlist.m3u8
 
 #EXTINF:-1 tvg-id="pe0021" tvg-logo="https://i.imgur.com/KZDAx7Z.png" group-title="Perú", Viva TV
 http://38.252.208.34:40000/play/a0ex/index.m3u8
 
 #EXTINF:-1 tvg-id="pe0020" tvg-logo="https://i.imgur.com/Pw9EiXe.png" group-title="Perú", La Tele
-http://190.93.224.42/LA-TELE/index.m3u8
+https://cablered.iptvperu.tv:1936/cablered/la_tele.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="pe0006" tvg-logo="https://i.imgur.com/MJmGtGN.png" group-title="Perú", Global
-http://190.93.224.42/GLOBAL/index.m3u8
+https://cablered.iptvperu.tv:1936/cablered/global.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="pe0019" tvg-logo="https://i.imgur.com/Z5LEjHC.png" group-title="Perú", TV Perú Noticias
 http://190.93.224.42/TV-PERU/index.m3u8
@@ -148,13 +148,13 @@ http://186.33.57.100:8000/play/a27o/index.m3u8
 https://stream1.bitred.cl/ntn24/index.m3u8
 
 #EXTINF:-1 tvg-id="co0001" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0001.png" group-title="Colombia", Caracol
-http://200.115.96.61:9090/play/a0jk/index.m3u8
+http://190.60.45.197:2222/play/a03e/index.m3u8
 
 #EXTINF:-1 tvg-id="co0002" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0002.png" group-title="Colombia", Canal RCN
-http://200.115.96.61:9090/play/a0ma/index.m3u8
+http://190.60.45.197:2222/play/a03f/index.m3u8
 
 #EXTINF:-1 tvg-id="co0010" tvg-logo="https://i.imgur.com/KEHTmee.png" group-title="Colombia", City TV
-http://38.134.250.110:8000/play/a00z/index.m3u8
+http://190.60.45.197:2222/play/a03q/index.m3u8
 
 #EXTINF:-1 tvg-id="co0004" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0004.png" group-title="Colombia", Señal Colombia
 https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8
@@ -162,14 +162,14 @@ https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u
 #EXTINF:-1 tvg-id="co0007" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/co0007.png" group-title="Colombia", Telepacifico
 https://live-edge-par-1.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC021/live-telepacifico/index.m3u8
 
-#EXTINF:-1 tvg-id="co0006" tvg-logo="https://i.imgur.com/BaVUca9.png" group-title="Colombia", Teleantioquia (GEO/VPN)
-https://liveingesta118.cdnmedia.tv/teleantioquialive/smil:dvrlive.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="co0006" tvg-logo="https://i.imgur.com/BaVUca9.png" group-title="Colombia", Teleantioquia
+ http://190.60.45.197:2222/play/a03y/index.m3u8
 
-#EXTINF:-1 tvg-id="co0015" tvg-logo="https://i.imgur.com/FiH4Bwk.png" group-title="Colombia", Telecaribe (GEO/VPN)
-https://liveingesta118.cdnmedia.tv/telecaribetvlive/smil:rtmp01.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="co0015" tvg-logo="https://i.imgur.com/FiH4Bwk.png" group-title="Colombia", Telecaribe
+http://190.60.45.197:2222/play/a046/index.m3u8
 
-#EXTINF:-1 tvg-id="co0003" tvg-logo="https://i.imgur.com/PAYs33u.png" group-title="Colombia", Canal 1 (GEO/VPN)
-https://mdstrm.com/live-stream-playlist/5a5e1c2568b1910913db5fe2.m3u8
+#EXTINF:-1 tvg-id="co0003" tvg-logo="https://i.imgur.com/PAYs33u.png" group-title="Colombia", Canal 1
+http://190.60.45.197:2222/play/a03c/index.m3u8
 
 #EXTINF:-1 tvg-id="mx0002" tvg-logo="https://i.imgur.com/lKIehwC.png" group-title="México", Azteca UNO
 http://201.174.175.3:8000/play/a0k4/index.m3u8
@@ -208,7 +208,7 @@ https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8
 https://ddycmnicl95kp.cloudfront.net/live/25646ipbno2g/master.m3u8
 
 #EXTINF:-1 tvg-id="py0003" tvg-logo="https://i.imgur.com/GVTbRus.png" group-title="Paraguay", Trece
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8
+https://tv.mitvparaguay.com/hls?id=trece&type=hls
 
 #EXTINF:-1 tvg-id="py0010" tvg-logo="https://i.imgur.com/c2Vf5lP.png" group-title="Paraguay", Unicanal
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/72.m3u8
@@ -427,7 +427,7 @@ https://streaming.onnethn.com/SPACE_HD/playlist.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
 
 #EXTINF:-1 tvg-id="1834" tvg-logo="https://i.imgur.com/Cb2W5QY.png" group-title="Cine & Series", Studio Universal
-https://streaming.onnethn.com/STUDIO_UNIVERSAL_HD/playlist.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8
 
 #EXTINF:-1 tvg-id="0807" tvg-logo="https://i.imgur.com/vtGCzlq.png" group-title="Cine & Series", TCM
 https://streaming.onnethn.com/TCM_HD/playlist.m3u8
@@ -439,7 +439,7 @@ https://cablered.iptvperu.tv:1936/cablered/tnt_new/playlist.m3u8
 https://streaming.onnethn.com/TNT_SERIES/playlist.m3u8
 
 #EXTINF:-1 tvg-id="2804" tvg-logo="https://i.imgur.com/qLTp2jn.png" group-title="Cine & Series", Universal TV
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/61.m3u8
+https://streaming.onnethn.com/UNIVERSAL_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0809" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0809.png" group-title="Cine & Series", USA Network
 https://cablered.iptvperu.tv:1936/cablered/usa.stream/playlist.m3u8
