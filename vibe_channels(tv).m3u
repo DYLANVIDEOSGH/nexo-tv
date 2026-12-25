@@ -18,7 +18,7 @@ http://190.93.224.42/PANAMERICANA/index.m3u8
 #EXTINF:-1 tvg-id="pe0007" tvg-logo="https://i.imgur.com/ZLPPVn9.png" group-title="Perú", Canal N
 http://45.186.254.75:8000/play/a09i/index.m3u8
 
-#EXTINF:-1 tvg-id="pe0005" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0005.png" group-title="Perú", TV Perú
+#EXTINF:-1 tvg-id="pe0005" tvg-logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/1795.png" group-title="Perú", TV Perú
 http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8
 
 #EXTINF:-1 tvg-id="pe0008" tvg-logo="https://raw.githubusercontent.com/DYLANVIDEOS26/logos/refs/heads/main/directv/peru/sd/196.png" group-title="Perú", ATV+
@@ -129,7 +129,7 @@ https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.
 #EXTINF:-1 tvg-id="ar0012" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0012.png" group-title="Argentina", C5N
 http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090586&extension=m3u8
 
-#EXTINF:-1 tvg-id="ar0014" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0014.png" group-title="Argentina", Canal 26
+#EXTINF:-1 tvg-id="ar0014" tvg-logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/720.png" group-title="Argentina", Canal 26
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 
 #EXTINF:-1 tvg-id="ar0013" tvg-logo="https://foros.forounivers.com/uploads/monthly_2024_02/large.CrnicaTV.png.5e6ebaa11dc0248fe0054bb28a2893de.png" group-title="Argentina", Crónica
@@ -303,7 +303,7 @@ http://201.240.104.137:8000/play/dtvmas/index.m3u8
 #EXTINF:-1 tvg-id="0648" tvg-logo="https://cdn2.storage.foromedios.com/optimized/3X/0/e/0ee5e87c9413b431996de99603f53f7234655bf9_2_525x500.png" group-title="¡Fútbol!", El Garage TV
 https://stream1.sersat.com/hls/garagetv.m3u8
 
-#EXTINF:-1 tvg-id="2411" tvg-logo="https://i.imgur.com/QLrlCHi.png" group-title="¡Fútbol!", ESPN Sur
+#EXTINF:-1 tvg-id="0411" tvg-logo="https://i.imgur.com/QLrlCHi.png" group-title="¡Fútbol!", ESPN Sur
 https://cablered.iptvperu.tv:1936/cablered/espn_new/playlist.m3u8
 
 #EXTINF:-1 tvg-id="6412" tvg-logo="https://i.imgur.com/sH9dKbE.png" group-title="¡Fútbol!", ESPN 2 Sur
@@ -618,7 +618,7 @@ https://cablered.iptvperu.tv:1936/cablered/bethel_new/playlist.m3u8
 #EXTINF:-1 tvg-id="0629" tvg-logo="https://i.imgur.com/Vak8IPD.png" group-title="Religión", Canal Luz
 https://cablered.iptvperu.tv:1936/cablered/canalluz/playlist.m3u8
 
-#EXTINF:-1 tvg-id="0866" tvg-logo="noimage.png" group-title="Religión", Daystar Español
+#EXTINF:-1 tvg-id="0866" tvg-logo="https://i.imgur.com/u6eqsi4.png" group-title="Religión", Daystar Español
 https://live-mcl.cdn01.net/smarttv/64wj6m6d8/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0623" tvg-logo="https://i.imgur.com/dj8dHz1.png" group-title="Religión", Enlace
@@ -654,8 +654,8 @@ https://streaming.onnethn.com/GOLDEN_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="0823" tvg-logo="https://i.imgur.com/F9Y2vIW.png" group-title="ViX Premium (Pack)", Golden Edge
 https://cablered.iptvperu.tv:1936/cablered/goldenedge_new/playlist.m3u8
 
-#EXTINF:-1 tvg-id="0837" tvg-logo="https://i.imgur.com/q7cPWEH.png" group-title="ViX Premium (Pack)", Las Estrellas
-http://190.60.47.182:8000/play/a0dy/index.m3u8
+#EXTINF:-1 tvg-id="4837" tvg-logo="https://i.imgur.com/q7cPWEH.png" group-title="ViX Premium (Pack)", Las Estrellas
+http://190.93.224.42/CANAL-LAS-ESTRELLAS/index.m3u8
 
 #EXTINF:-1 tvg-id="0507" tvg-logo="https://i.imgur.com/FpyseUz.png" group-title="ViX Premium (Pack)", Telehit
 http://177.234.218.66:8084/play/a07s/index.m3u8
