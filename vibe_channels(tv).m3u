@@ -639,6 +639,12 @@ http://45.182.22.53:8000/play/a0c5/index.m3u8
 #EXTINF:-1 tvg-id="0538" tvg-logo="https://i.imgur.com/AZg5OK8.png" group-title="Música", Sin Limites
 http://45.171.64.30:6060/play/a010/index.m3u8
 
+#EXTINF:-1 tvg-id="XXX1" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/XXX1.png" group-title="+18", Playboy
+https://cablered.iptvperu.tv:1936/cablered/Playboy/playlist.m3u8
+
+#EXTINF:-1 tvg-id="XXX2" tvg-logo="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/XXX2.png" group-title="+18", Venus
+https://cablered.iptvperu.tv:1936/cablered/venus_new/playlist.m3u8
+
 #EXTINF:-1 tvg-id="0516" tvg-logo="https://i.imgur.com/d8ZTUSI.png" group-title="ViX Premium (Pack)", Bandamax
 https://cablered.iptvperu.tv:1936/cablered/bandamax_new/playlist.m3u8
 
